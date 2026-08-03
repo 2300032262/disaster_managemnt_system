@@ -1,0 +1,497 @@
+/*=========================================================
+    RESPONSIVE CSS
+    Disaster Management System
+    Version: 1.0.0
+=========================================================*/
+
+
+/*=========================================================
+    LARGE DESKTOP
+    1400px+
+=========================================================*/
+
+@media (min-width: 1400px) {
+
+    .container {
+
+        max-width: 1320px;
+
+    }
+
+
+    .hero-content h1 {
+
+        font-size: 4rem;
+
+    }
+
+
+    .cards-grid {
+
+        grid-template-columns: repeat(4, 1fr);
+
+    }
+
+}
+
+
+
+/*=========================================================
+    LAPTOP
+    1200px
+=========================================================*/
+
+@media (max-width: 1200px) {
+
+
+    .container {
+
+        width: 90%;
+
+    }
+
+
+    .hero-grid {
+
+        gap: 40px;
+
+    }
+
+
+    .hero-content h1 {
+
+        font-size: 3rem;
+
+    }
+
+
+    .cards-grid {
+
+        grid-template-columns: repeat(3, 1fr);
+
+    }
+
+
+    .stats-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .footer-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+
+/*=========================================================
+    TABLET DEVICES
+    992px
+=========================================================*/
+
+@media (max-width: 992px) {
+
+
+    .navbar {
+
+        position: relative;
+
+    }
+
+
+    .nav-links {
+
+        position: absolute;
+
+        top: 70px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: var(--bg-color);
+
+        flex-direction: column;
+
+        padding: 25px;
+
+        display: none;
+
+        box-shadow: var(--shadow);
+
+        z-index: 999;
+
+    }
+
+
+    .nav-links.active {
+
+        display: flex;
+
+    }
+
+
+    .mobile-menu {
+
+        display: block;
+
+    }
+
+
+    .hero-grid {
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+    }
+
+
+    .hero-image img {
+
+        max-width: 500px;
+
+        margin: auto;
+
+    }
+
+
+    .hero-buttons {
+
+        justify-content: center;
+
+    }
+
+
+    .cards-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .donation-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .timeline-item {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+
+    .partner-grid {
+
+        grid-template-columns: repeat(3,1fr);
+
+    }
+
+
+}
+
+
+
+/*=========================================================
+    MOBILE DEVICES
+    768px
+=========================================================*/
+
+@media (max-width:768px) {
+
+
+    html {
+
+        font-size: 90%;
+
+    }
+
+
+    .container {
+
+        width: 92%;
+
+    }
+
+
+    .header {
+
+        padding: 15px 0;
+
+    }
+
+
+    .logo {
+
+        font-size: 1.3rem;
+
+    }
+
+
+    .hero {
+
+        padding: 60px 0;
+
+    }
+
+
+    .hero-content h1 {
+
+        font-size: 2.2rem;
+
+    }
+
+
+    .hero-content p {
+
+        font-size: 1rem;
+
+    }
+
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+
+    .btn {
+
+        width: 100%;
+
+        max-width: 280px;
+
+    }
+
+
+    .cards-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .stats-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .footer-grid {
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+    }
+
+
+    .social-links {
+
+        justify-content: center;
+
+    }
+
+
+    .newsletter-form {
+
+        flex-direction: column;
+
+    }
+
+
+    .newsletter-form input,
+    .newsletter-form button {
+
+        width:100%;
+
+    }
+
+
+    .amount-grid {
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+
+    .partner-grid {
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+
+}
+
+
+
+/*=========================================================
+    SMALL MOBILE
+    480px
+=========================================================*/
+
+@media (max-width:480px) {
+
+
+    html {
+
+        font-size:85%;
+
+    }
+
+
+    .hero-content h1 {
+
+        font-size:1.8rem;
+
+    }
+
+
+    .section-title h2 {
+
+        font-size:1.7rem;
+
+    }
+
+
+    .logo span {
+
+        display:none;
+
+    }
+
+
+    .amount-grid {
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .partner-grid {
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .card {
+
+        padding:20px;
+
+    }
+
+
+    .footer-bottom {
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+
+
+}
+
+
+
+/*=========================================================
+    EXTRA SMALL DEVICES
+    360px
+=========================================================*/
+
+@media (max-width:360px) {
+
+
+    .hero-content h1 {
+
+        font-size:1.6rem;
+
+    }
+
+
+    .mobile-menu {
+
+        font-size:1.2rem;
+
+    }
+
+
+    .btn {
+
+        padding:12px 20px;
+
+    }
+
+
+}
+
+
+
+/*=========================================================
+    LANDSCAPE MOBILE
+=========================================================*/
+
+@media (max-height:500px) and (orientation:landscape) {
+
+
+    .hero {
+
+        padding:40px 0;
+
+    }
+
+
+    .hero-image img {
+
+        max-height:300px;
+
+    }
+
+
+}
+
+
+
+/*=========================================================
+    PRINT MODE
+=========================================================*/
+
+@media print {
+
+
+    .header,
+    .footer,
+    .btn,
+    .mobile-menu {
+
+        display:none;
+
+    }
+
+
+    body {
+
+        background:white;
+
+        color:black;
+
+    }
+
+
+}

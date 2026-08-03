@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Learn about different types of natural and man-made disasters, their causes, impacts, prevention measures, and emergency preparedness.">
+
+    <meta name="keywords"
+          content="Disasters, Earthquake, Flood, Cyclone, Fire, Tsunami, Landslide, Drought, Disaster Management">
+
+    <meta name="author"
+          content="Disaster Management System">
+
+    <title>Disasters | Disaster Management System</title>
+
+    <!-- Favicon -->
+
+    <link rel="icon"
+          href="assets/images/favicon.png"
+          type="image/png">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+</head>
+
+<body>
+
+    <main>
+
+    <!--==============================
+        PRELOADER
+    ==============================-->
+
+    <div id="preloader">
+
+        <div class="loader-ring"></div>
+
+        <h2>Loading Disaster Management System...</h2>
+
+    </div>
+
+    <!--==============================
+        SCROLL PROGRESS BAR
+    ==============================-->
+
+    <div id="progressContainer">
+
+        <div id="progressBar"></div>
+
+    </div>
+
+    <!--==============================
+        HEADER
+    ==============================-->
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html"
+               class="logo">
+
+                <i class="fa-solid fa-shield-heart"></i>
+
+                <span>DisasterMS</span>
+
+            </a>
+
+            <nav class="navbar">
+
+                <ul class="nav-links">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li>
+                        <a href="disasters.html"
+                           class="active">
+                            Disasters
+                        </a>
+                    </li>
+
+                    <li><a href="alerts.html">Alerts</a></li>
+
+                    <li><a href="emergency.html">Emergency</a></li>
+
+                    <li><a href="shelters.html">Shelters</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <button id="darkModeToggle"
+                        class="icon-btn">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <a href="emergency.html"
+                   class="btn btn-danger">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    SOS Help
+
+                </a>
+
+                <button class="mobile-menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!--==============================
+        HERO SECTION
+    ==============================-->
+
+    <section class="page-hero disaster-hero">
+
+        <div class="container">
+
+            <div class="hero-content reveal">
+
+                <span class="section-badge">
+
+                    <i class="fa-solid fa-house-crack"></i>
+
+                    Disaster Awareness
+
+                </span>
+
+                <h1>
+
+                    Understand Different Types of
+                    <span>Disasters & Emergency Response</span>
+
+                </h1>
+
+                <p>
+
+                    Learn about natural and human-made disasters,
+                    understand their causes, recognize warning signs,
+                    and discover effective preparedness and safety
+                    measures to protect lives and property.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="alerts.html"
+                       class="btn btn-primary">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        View Live Alerts
+
+                    </a>
+
+                    <a href="emergency.html"
+                       class="btn btn-danger">
+
+                        <i class="fa-solid fa-phone-volume"></i>
+
+                        Emergency Help
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        DISASTER TYPES SECTION START
+    ==============================-->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Major Disasters</span>
+
+                <h2>Types of Disasters We Monitor</h2>
+
+                <p>
+
+                    Explore the major disasters that affect communities
+                    and learn how to prepare for each situation.
+
+                </p>
+
+            </div>
+
+            <div class="cards-grid">
+
+
+
+                                <!--==============================
+                    EARTHQUAKE
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-house-crack"></i>
+
+                    <h3>Earthquake</h3>
+
+                    <p>
+                        Sudden movement of the Earth's crust causing
+                        severe ground shaking, structural damage,
+                        landslides, and infrastructure collapse.
+                    </p>
+
+                    <ul class="feature-list">
+
+                        <li>✔ Drop, Cover & Hold</li>
+
+                        <li>✔ Stay Away from Windows</li>
+
+                        <li>✔ Keep Emergency Kit Ready</li>
+
+                    </ul>
+
+                </div>
+
+                <!--==============================
+                    FLOOD
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-water"></i>
+
+                    <h3>Flood</h3>
+
+                    <p>
+                        Heavy rainfall, overflowing rivers, or dam
+                        failures may cause flooding that threatens
+                        homes, agriculture, transportation, and lives.
+                    </p>
+
+                    <ul class="feature-list">
+
+                        <li>✔ Move to Higher Ground</li>
+
+                        <li>✔ Avoid Flood Water</li>
+
+                        <li>✔ Follow Official Alerts</li>
+
+                    </ul>
+
+                </div>
+
+                <!--==============================
+                    CYCLONE
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-wind"></i>
+
+                    <h3>Cyclone</h3>
+
+                    <p>
+                        Powerful storms with heavy rain and strong
+                        winds capable of damaging buildings,
+                        trees, power lines, and coastal areas.
+                    </p>
+
+                    <ul class="feature-list">
+
+                        <li>✔ Stay Indoors</li>
+
+                        <li>✔ Secure Loose Objects</li>
+
+                        <li>✔ Evacuate if Ordered</li>
+
+                    </ul>
+
+                </div>
+
+                <!--==============================
+                    FIRE
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-fire"></i>
+
+                    <h3>Fire</h3>
+
+                    <p>
+                        Residential, industrial, and forest fires
+                        spread rapidly and require immediate
+                        evacuation and emergency response.
+                    </p>
+
+                    <ul class="feature-list">
+
+                        <li>✔ Call Fire Service</li>
+
+                        <li>✔ Use Fire Extinguishers Safely</li>
+
+                        <li>✔ Never Use Elevators</li>
+
+                    </ul>
+
+                </div>
+
+                <!--==============================
+                    TSUNAMI
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-water-ladder"></i>
+
+                    <h3>Tsunami</h3>
+
+                    <p>
+                        Massive sea waves triggered by underwater
+                        earthquakes or volcanic eruptions that
+                        affect coastal communities.
+                    </p>
+
+                    <ul class="feature-list">
+
+                        <li>✔ Move Inland Immediately</li>
+
+                        <li>✔ Follow Evacuation Routes</li>
+
+                        <li>✔ Stay Away Until Safe</li>
+
+                    </ul>
+
+                </div>
+
+                <!--==============================
+                    LANDSLIDE
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-mountain"></i>
+
+                    <h3>Landslide</h3>
+
+                    <p>
+                        Movement of soil and rocks down slopes due
+                        to rainfall, earthquakes, erosion, or
+                        unstable terrain.
+                    </p>
+
+                    <ul class="feature-list">
+
+                        <li>✔ Leave Dangerous Slopes</li>
+
+                        <li>✔ Watch for Cracks</li>
+
+                        <li>✔ Follow Rescue Instructions</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        SAFETY GUIDELINES SECTION
+    ==============================-->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Safety Guidelines</span>
+
+                <h2>Be Prepared Before Any Disaster</h2>
+
+                <p>
+
+                    Simple preparedness measures can significantly
+                    reduce risks and improve survival during emergencies.
+
+                </p>
+
+            </div>
+
+            <div class="cards-grid">
+
+
+
+
+                                <!--==============================
+                    SAFETY GUIDELINES
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <h3>Prepare Your Home</h3>
+
+                    <p>
+                        Secure heavy furniture, check electrical wiring,
+                        reinforce weak structures, and identify safe exits.
+                    </p>
+
+                </div>
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-kit-medical"></i>
+
+                    <h3>First Aid Knowledge</h3>
+
+                    <p>
+                        Learn CPR, wound care, and emergency first aid to
+                        assist injured people before medical help arrives.
+                    </p>
+
+                </div>
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-phone-volume"></i>
+
+                    <h3>Emergency Contacts</h3>
+
+                    <p>
+                        Save emergency numbers and keep family members
+                        informed about evacuation plans and meeting points.
+                    </p>
+
+                </div>
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-bullhorn"></i>
+
+                    <h3>Follow Official Alerts</h3>
+
+                    <p>
+                        Stay updated through government alerts, weather
+                        warnings, and local emergency broadcasts.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        EMERGENCY KIT
+    ==============================-->
+
+    <section class="emergency-kit section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Emergency Kit</span>
+
+                <h2>Essential Disaster Survival Items</h2>
+
+            </div>
+
+            <div class="cards-grid">
+
+                <div class="card reveal">
+                    <i class="fa-solid fa-bottle-water"></i>
+                    <h3>Drinking Water</h3>
+                    <p>Minimum 3 days supply for every family member.</p>
+                </div>
+
+                <div class="card reveal">
+                    <i class="fa-solid fa-bread-slice"></i>
+                    <h3>Food Supplies</h3>
+                    <p>Non-perishable food with long shelf life.</p>
+                </div>
+
+                <div class="card reveal">
+                    <i class="fa-solid fa-kit-medical"></i>
+                    <h3>First Aid Kit</h3>
+                    <p>Bandages, medicines, antiseptic, and basic medical supplies.</p>
+                </div>
+
+                <div class="card reveal">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <h3>Flashlight</h3>
+                    <p>Carry a flashlight with extra batteries.</p>
+                </div>
+
+                <div class="card reveal">
+                    <i class="fa-solid fa-radio"></i>
+                    <h3>Emergency Radio</h3>
+                    <p>Battery-powered radio for official emergency updates.</p>
+                </div>
+
+                <div class="card reveal">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h3>Power Bank</h3>
+                    <p>Keep mobile devices charged during emergencies.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        DISASTER STATISTICS
+    ==============================-->
+
+    <section class="statistics section-padding">
+
+        <div class="container">
+
+            <div class="cards-grid">
+
+                <div class="stat-box">
+
+                    <h2 data-counter="25">0</h2>
+
+                    <p>Major Disaster Types</p>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <h2 data-counter="500">0</h2>
+
+                    <p>Emergency Shelters</p>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <h2 data-counter="1500">0</h2>
+
+                    <p>Rescue Volunteers</p>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <h2 data-counter="100000">0</h2>
+
+                    <p>Citizens Protected</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        FAQ
+    ==============================-->
+
+    <section class="faq-section section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Frequently Asked Questions</span>
+
+                <h2>Disaster Preparedness FAQs</h2>
+
+            </div>
+
+            <div class="accordion">
+
+                <div class="accordion-item">
+
+                    <div class="accordion-header">
+
+                        <h3>What should I do during an earthquake?</h3>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                    <div class="accordion-body">
+
+                        <p>
+                            Drop, Cover, and Hold. Stay away from windows
+                            and wait until the shaking stops.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="accordion-item">
+
+                    <div class="accordion-header">
+
+                        <h3>What should every emergency kit include?</h3>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                    <div class="accordion-body">
+
+                        <p>
+                            Water, food, medicines, flashlight,
+                            radio, batteries, important documents,
+                            and emergency contact information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="accordion-item">
+
+                    <div class="accordion-header">
+
+                        <h3>Where can I find safe shelters?</h3>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                    <div class="accordion-body">
+
+                        <p>
+                            Visit the Shelters page to locate nearby
+                            emergency shelters and relief centers.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+                <!--==============================
+                EMERGENCY CALL TO ACTION
+            ==============================-->
+
+            <section class="cta-section section-padding">
+
+                <div class="container">
+
+                    <div class="cta-box reveal">
+
+                        <span class="section-badge">
+
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+
+                            Stay Prepared
+
+                        </span>
+
+                        <h2>
+                            Your Preparedness Can Save Lives
+                        </h2>
+
+                        <p>
+
+                            Stay informed with official alerts, prepare an
+                            emergency kit, learn evacuation procedures,
+                            and help protect your family and community
+                            during disasters.
+
+                        </p>
+
+                        <div class="hero-buttons">
+
+                            <a href="alerts.html"
+                               class="btn btn-primary">
+
+                                <i class="fa-solid fa-bell"></i>
+
+                                View Live Alerts
+
+                            </a>
+
+                            <a href="emergency.html"
+                               class="btn btn-danger">
+
+                                <i class="fa-solid fa-phone-volume"></i>
+
+                                Request Emergency Help
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!--==============================
+                FOOTER
+        ==============================-->
+
+        <footer class="footer">
+
+            <div class="container">
+
+                <div class="footer-grid">
+
+                    <!-- About -->
+
+                    <div class="footer-column">
+
+                        <h3>
+
+                            <i class="fa-solid fa-shield-heart"></i>
+
+                            DisasterMS
+
+                        </h3>
+
+                        <p>
+
+                            Disaster Management System provides
+                            disaster awareness, emergency alerts,
+                            rescue coordination, shelter locations,
+                            and preparedness resources for citizens.
+
+                        </p>
+
+                    </div>
+
+                    <!-- Quick Links -->
+
+                    <div class="footer-column">
+
+                        <h4>Quick Links</h4>
+
+                        <ul>
+
+                            <li><a href="index.html">Home</a></li>
+
+                            <li><a href="about.html">About</a></li>
+
+                            <li><a href="disasters.html">Disasters</a></li>
+
+                            <li><a href="alerts.html">Alerts</a></li>
+
+                            <li><a href="emergency.html">Emergency</a></li>
+
+                            <li><a href="shelters.html">Shelters</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Emergency Numbers -->
+
+                    <div class="footer-column">
+
+                        <h4>Emergency Numbers</h4>
+
+                        <ul>
+
+                            <li>
+
+                                <i class="fa-solid fa-phone"></i>
+
+                                National Emergency : 112
+
+                            </li>
+
+                            <li>
+
+                                <i class="fa-solid fa-fire"></i>
+
+                                Fire Service : 101
+
+                            </li>
+
+                            <li>
+
+                                <i class="fa-solid fa-truck-medical"></i>
+
+                                Ambulance : 108
+
+                            </li>
+
+                            <li>
+
+                                <i class="fa-solid fa-shield"></i>
+
+                                Police : 100
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Social Media -->
+
+                    <div class="footer-column">
+
+                        <h4>Follow Us</h4>
+
+                        <div class="social-links">
+
+                            <a href="#">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-x-twitter"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="footer-bottom">
+
+                    <p>
+
+                        © 2026 Disaster Management System.
+                        All Rights Reserved.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+</footer>
+
+        <!--==============================
+            SCROLL TO TOP
+        ==============================-->
+
+        <button class="scroll-top"
+                aria-label="Scroll To Top">
+
+            <i class="fa-solid fa-arrow-up"></i>
+
+        </button>
+
+        <!--==============================
+            JAVASCRIPT
+        ==============================-->
+
+        <script src="assets/js/main.js"></script>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Emergency assistance portal for Disaster Management System. Get immediate help, emergency contacts, ambulance, police, fire services, and rescue support.">
+
+    <meta name="keywords"
+          content="Emergency, SOS, Ambulance, Fire, Police, Rescue, Disaster Management">
+
+    <meta name="author"
+          content="Disaster Management System">
+
+    <title>Emergency | Disaster Management System</title>
+
+    <!-- Favicon -->
+
+    <link rel="icon"
+          href="assets/images/favicon.png"
+          type="image/png">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS Files -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+</head>
+
+<body>
+
+    <main>
+
+    <!--==============================
+        PRELOADER
+    ==============================-->
+
+    <div id="preloader">
+
+        <div class="loader-ring"></div>
+
+        <h2>Loading Emergency Services...</h2>
+
+    </div>
+
+    <!--==============================
+        SCROLL PROGRESS BAR
+    ==============================-->
+
+    <div id="progressContainer">
+
+        <div id="progressBar"></div>
+
+    </div>
+
+    <!--==============================
+        HEADER
+    ==============================-->
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html"
+               class="logo">
+
+                <i class="fa-solid fa-shield-heart"></i>
+
+                <span>DisasterMS</span>
+
+            </a>
+
+            <nav class="navbar">
+
+                <ul class="nav-links">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="disasters.html">Disasters</a></li>
+
+                    <li><a href="alerts.html">Alerts</a></li>
+
+                    <li>
+                        <a href="emergency.html"
+                           class="active">
+                            Emergency
+                        </a>
+                    </li>
+
+                    <li><a href="shelters.html">Shelters</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <button id="darkModeToggle"
+                        class="icon-btn">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <a href="#emergency-services"
+                   class="btn btn-danger">
+
+                    <i class="fa-solid fa-phone-volume"></i>
+
+                    SOS Help
+
+                </a>
+
+                <button class="mobile-menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!--==============================
+        HERO SECTION
+    ==============================-->
+
+    <section class="page-hero emergency-hero">
+
+        <div class="container">
+
+            <div class="hero-content reveal">
+
+                <span class="section-badge">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    Emergency Assistance
+
+                </span>
+
+                <h1>
+
+                    Immediate
+                    <span>Emergency Support</span>
+
+                </h1>
+
+                <p>
+
+                    Contact emergency responders instantly,
+                    request rescue assistance, locate hospitals,
+                    and access important emergency helpline numbers
+                    during disasters.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#emergency-services"
+                       class="btn btn-danger">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Get Emergency Help
+
+                    </a>
+
+                    <a href="shelters.html"
+                       class="btn btn-primary">
+
+                        <i class="fa-solid fa-house"></i>
+
+                        Find Shelters
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        EMERGENCY SERVICES START
+    ==============================-->
+
+    <section id="emergency-services"
+             class="section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Emergency Services</span>
+
+                <h2>24×7 Emergency Response</h2>
+
+                <p>
+
+                    Contact the appropriate emergency service
+                    immediately for fast response and assistance.
+
+                </p>
+
+            </div>
+
+            <div class="cards-grid">
+
+
+
+                                <!--==============================
+                    AMBULANCE SERVICE
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-truck-medical"></i>
+
+                    <h3>Ambulance Service</h3>
+
+                    <p>
+
+                        Immediate medical transportation for
+                        accident victims and emergency patients.
+
+                    </p>
+
+                    <h4>Helpline : 108</h4>
+
+                    <a href="tel:108"
+                       class="btn btn-primary">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Call Ambulance
+
+                    </a>
+
+                </div>
+
+                <!--==============================
+                    FIRE SERVICE
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-fire"></i>
+
+                    <h3>Fire & Rescue</h3>
+
+                    <p>
+
+                        Report residential, industrial,
+                        forest fires, gas leaks, and rescue
+                        emergencies immediately.
+
+                    </p>
+
+                    <h4>Helpline : 101</h4>
+
+                    <a href="tel:101"
+                       class="btn btn-danger">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Call Fire Service
+
+                    </a>
+
+                </div>
+
+                <!--==============================
+                    POLICE
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <h3>Police Department</h3>
+
+                    <p>
+
+                        Contact police for security,
+                        law enforcement, missing persons,
+                        and emergency protection.
+
+                    </p>
+
+                    <h4>Helpline : 100</h4>
+
+                    <a href="tel:100"
+                       class="btn btn-primary">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Call Police
+
+                    </a>
+
+                </div>
+
+                <!--==============================
+                    NATIONAL EMERGENCY
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-phone-volume"></i>
+
+                    <h3>National Emergency</h3>
+
+                    <p>
+
+                        Unified emergency response number
+                        for immediate assistance across India.
+
+                    </p>
+
+                    <h4>Helpline : 112</h4>
+
+                    <a href="tel:112"
+                       class="btn btn-danger">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Call 112
+
+                    </a>
+
+                </div>
+
+                <!--==============================
+                    DISASTER RESPONSE
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-people-carry-box"></i>
+
+                    <h3>Rescue Teams</h3>
+
+                    <p>
+
+                        Specialized disaster response teams
+                        for floods, earthquakes, cyclones,
+                        and other natural disasters.
+
+                    </p>
+
+                    <h4>24×7 Available</h4>
+
+                    <button class="btn btn-primary">
+
+                        <i class="fa-solid fa-life-ring"></i>
+
+                        Request Rescue
+
+                    </button>
+
+                </div>
+
+                <!--==============================
+                    MEDICAL SUPPORT
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-hospital"></i>
+
+                    <h3>Nearest Hospital</h3>
+
+                    <p>
+
+                        Locate nearby hospitals, trauma
+                        centers, blood banks, and emergency
+                        medical facilities.
+
+                    </p>
+
+                    <button class="btn btn-primary">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Find Hospital
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        EMERGENCY CONTACT DIRECTORY
+    ==============================-->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Emergency Directory</span>
+
+                <h2>Important Emergency Numbers</h2>
+
+            </div>
+
+            <div class="cards-grid">
+
+                <div class="card reveal">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <h3>National Emergency</h3>
+
+                    <p>112</p>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <i class="fa-solid fa-fire"></i>
+
+                    <h3>Fire Service</h3>
+
+                    <p>101</p>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <i class="fa-solid fa-truck-medical"></i>
+
+                    <h3>Ambulance</h3>
+
+                    <p>108</p>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <h3>Police</h3>
+
+                    <p>100</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        QUICK ACTIONS START
+    ==============================-->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Quick Actions</span>
+
+                <h2>Emergency Assistance Services</h2>
+
+            </div>
+
+            <div class="cards-grid">
+
+
+
+
+                                <!--==============================
+                    QUICK ACTIONS
+                ==============================-->
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-location-crosshairs"></i>
+
+                    <h3>Share Your Location</h3>
+
+                    <p>
+
+                        Share your live location with emergency
+                        responders for faster rescue assistance.
+
+                    </p>
+
+                    <button class="btn btn-primary">
+
+                        <i class="fa-solid fa-location-arrow"></i>
+
+                        Share Location
+
+                    </button>
+
+                </div>
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-user-group"></i>
+
+                    <h3>Request Rescue</h3>
+
+                    <p>
+
+                        Send an emergency rescue request with
+                        your current situation and location.
+
+                    </p>
+
+                    <button class="btn btn-danger">
+
+                        <i class="fa-solid fa-life-ring"></i>
+
+                        Request Help
+
+                    </button>
+
+                </div>
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <h3>Find Shelter</h3>
+
+                    <p>
+
+                        Locate nearby emergency shelters and
+                        evacuation centers during disasters.
+
+                    </p>
+
+                    <a href="shelters.html"
+                       class="btn btn-primary">
+
+                        <i class="fa-solid fa-map-location-dot"></i>
+
+                        View Shelters
+
+                    </a>
+
+                </div>
+
+                <div class="feature-card reveal">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <h3>Live Alerts</h3>
+
+                    <p>
+
+                        Monitor official disaster alerts,
+                        evacuation notices, and weather updates.
+
+                    </p>
+
+                    <a href="alerts.html"
+                       class="btn btn-primary">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        View Alerts
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        FIRST AID
+    ==============================-->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>First Aid</span>
+
+                <h2>Basic Emergency Care</h2>
+
+            </div>
+
+            <div class="cards-grid">
+
+                <div class="card reveal">
+
+                    <i class="fa-solid fa-heart-pulse"></i>
+
+                    <h3>CPR</h3>
+
+                    <p>
+
+                        Perform CPR only if trained while waiting
+                        for professional medical assistance.
+
+                    </p>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <i class="fa-solid fa-bandage"></i>
+
+                    <h3>Control Bleeding</h3>
+
+                    <p>
+
+                        Apply direct pressure using a clean cloth
+                        until emergency responders arrive.
+
+                    </p>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <i class="fa-solid fa-temperature-three-quarters"></i>
+
+                    <h3>Burn Care</h3>
+
+                    <p>
+
+                        Cool the affected area with clean running
+                        water. Do not apply ice directly.
+
+                    </p>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <i class="fa-solid fa-lungs"></i>
+
+                    <h3>Breathing Support</h3>
+
+                    <p>
+
+                        Ensure the airway remains clear and call
+                        emergency services immediately.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        EMERGENCY STATISTICS
+    ==============================-->
+
+    <section class="statistics section-padding">
+
+        <div class="container">
+
+            <div class="cards-grid">
+
+                <div class="stat-box">
+
+                    <h2 data-counter="112">0</h2>
+
+                    <p>National Emergency</p>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <h2 data-counter="500">0</h2>
+
+                    <p>Rescue Teams</p>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <h2 data-counter="1200">0</h2>
+
+                    <p>Medical Staff</p>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <h2 data-counter="100000">0</h2>
+
+                    <p>Citizens Assisted</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        FAQ
+    ==============================-->
+
+    <section class="faq-section section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Frequently Asked Questions</span>
+
+                <h2>Emergency Assistance FAQs</h2>
+
+            </div>
+
+            <div class="accordion">
+
+                <div class="accordion-item">
+
+                    <div class="accordion-header">
+
+                        <h3>When should I call 112?</h3>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                    <div class="accordion-body">
+
+                        <p>
+
+                            Call 112 immediately for any life-threatening
+                            emergency requiring police, fire, or ambulance
+                            assistance.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="accordion-item">
+
+                    <div class="accordion-header">
+
+                        <h3>How can I request rescue assistance?</h3>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                    <div class="accordion-body">
+
+                        <p>
+
+                            Use the "Request Rescue" option or contact
+                            the National Emergency Helpline with your
+                            exact location.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="accordion-item">
+
+                    <div class="accordion-header">
+
+                        <h3>Where can I locate emergency shelters?</h3>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                    <div class="accordion-body">
+
+                        <p>
+
+                            Visit the Shelters page to find the nearest
+                            evacuation centers and temporary shelters.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+                <!--==============================
+                EMERGENCY CALL TO ACTION
+            ==============================-->
+
+            <section class="cta-section section-padding">
+
+                <div class="container">
+
+                    <div class="cta-box reveal">
+
+                        <span class="section-badge">
+
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+
+                            Emergency Support Available 24×7
+
+                        </span>
+
+                        <h2>
+
+                            We're Ready To Help Anytime, Anywhere
+
+                        </h2>
+
+                        <p>
+
+                            During any disaster or emergency, stay calm,
+                            contact the appropriate emergency services,
+                            follow official instructions, and use our
+                            Disaster Management System to receive alerts,
+                            locate shelters, and request immediate rescue.
+
+                        </p>
+
+                        <div class="hero-buttons">
+
+                            <a href="tel:112"
+                               class="btn btn-danger">
+
+                                <i class="fa-solid fa-phone"></i>
+
+                                Call 112 Now
+
+                            </a>
+
+                            <a href="alerts.html"
+                               class="btn btn-primary">
+
+                                <i class="fa-solid fa-bell"></i>
+
+                                View Live Alerts
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!--==============================
+                FOOTER
+        ==============================-->
+
+        <footer class="footer">
+
+            <div class="container">
+
+                <div class="footer-grid">
+
+                    <!-- About -->
+
+                    <div class="footer-column">
+
+                        <h3>
+
+                            <i class="fa-solid fa-shield-heart"></i>
+
+                            DisasterMS
+
+                        </h3>
+
+                        <p>
+
+                            Disaster Management System provides
+                            emergency assistance, rescue coordination,
+                            live alerts, shelter information, disaster
+                            awareness, and preparedness resources to
+                            protect communities.
+
+                        </p>
+
+                    </div>
+
+                    <!-- Quick Links -->
+
+                    <div class="footer-column">
+
+                        <h4>Quick Links</h4>
+
+                        <ul>
+
+                            <li><a href="index.html">Home</a></li>
+
+                            <li><a href="about.html">About</a></li>
+
+                            <li><a href="disasters.html">Disasters</a></li>
+
+                            <li><a href="alerts.html">Alerts</a></li>
+
+                            <li><a href="emergency.html">Emergency</a></li>
+
+                            <li><a href="shelters.html">Shelters</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Emergency Numbers -->
+
+                    <div class="footer-column">
+
+                        <h4>Emergency Numbers</h4>
+
+                        <ul>
+
+                            <li>
+
+                                <i class="fa-solid fa-phone"></i>
+
+                                National Emergency : <strong>112</strong>
+
+                            </li>
+
+                            <li>
+
+                                <i class="fa-solid fa-fire"></i>
+
+                                Fire Service : <strong>101</strong>
+
+                            </li>
+
+                            <li>
+
+                                <i class="fa-solid fa-truck-medical"></i>
+
+                                Ambulance : <strong>108</strong>
+
+                            </li>
+
+                            <li>
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                                Police : <strong>100</strong>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Social Media -->
+
+                    <div class="footer-column">
+
+                        <h4>Follow Us</h4>
+
+                        <div class="social-links">
+
+                            <a href="#">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-x-twitter"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="footer-bottom">
+
+                    <p>
+
+                        © 2026 Disaster Management System.
+                        All Rights Reserved.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+</footer>
+
+        <!--==============================
+            SCROLL TO TOP
+        ==============================-->
+
+        <button class="scroll-top"
+                aria-label="Scroll To Top">
+
+            <i class="fa-solid fa-arrow-up"></i>
+
+        </button>
+
+        <!--==============================
+            JAVASCRIPT FILES
+        ==============================-->
+
+        <script src="assets/js/main.js"></script>
+
+    </main>
+
+</body>
+
+</html>

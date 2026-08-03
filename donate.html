@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--=========================================================
+        META INFORMATION
+    ==========================================================-->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Support disaster relief operations by donating to the Disaster Management System. Your contribution helps provide food, shelter, medical aid, and emergency assistance.">
+
+    <meta name="keywords"
+          content="Donate, Disaster Relief, Emergency Aid, Charity, Humanitarian Support">
+
+    <meta name="author"
+          content="Disaster Management System">
+
+    <title>Donate | Disaster Management System</title>
+
+    <!--=========================================================
+        FAVICON
+    ==========================================================-->
+
+    <link rel="icon"
+          href="assets/images/favicon.png">
+
+    <!--=========================================================
+        GOOGLE FONTS
+    ==========================================================-->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!--=========================================================
+        FONT AWESOME
+    ==========================================================-->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!--=========================================================
+        CSS FILES
+    ==========================================================-->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+</head>
+
+<body>
+
+<!--=========================================================
+    HEADER
+==========================================================-->
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="index.html" class="logo">
+
+            <i class="fa-solid fa-shield-heart"></i>
+
+            <span>DisasterCare</span>
+
+        </a>
+
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="disasters.html">Disasters</a></li>
+
+                <li><a href="alerts.html">Alerts</a></li>
+
+                <li><a href="emergency.html">Emergency</a></li>
+
+                <li><a href="shelters.html">Shelters</a></li>
+
+                <li><a href="volunteers.html">Volunteers</a></li>
+
+                <li>
+                    <a href="donate.html" class="active">
+                        Donate
+                    </a>
+                </li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <button class="mobile-menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!--=========================================================
+    HERO SECTION
+==========================================================-->
+
+<section class="hero donate-hero">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content animate-on-scroll">
+
+            <span class="section-tag">
+
+                ❤️ Disaster Relief Fund
+
+            </span>
+
+            <h1>
+
+                Your Donation
+                <br>
+                Can Save Lives
+
+            </h1>
+
+            <p>
+
+                Every contribution helps provide emergency food,
+                clean drinking water, temporary shelter,
+                medical assistance, rescue equipment,
+                and long-term recovery support for families
+                affected by disasters.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#donate-now"
+                   class="btn btn-primary">
+
+                    Donate Now
+
+                </a>
+
+                <a href="#impact"
+                   class="btn btn-outline">
+
+                    See Your Impact
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image animate-on-scroll">
+
+            <img src="assets/images/donate-hero.png"
+                 alt="Donate for Disaster Relief">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    QUICK IMPACT
+==========================================================-->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="cards-grid">
+
+            <div class="card">
+
+                <i class="fa-solid fa-bowl-food"></i>
+
+                <h3>Food Support</h3>
+
+                <p>
+
+                    Feed families affected by floods,
+                    earthquakes, cyclones, and other disasters.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-house"></i>
+
+                <h3>Emergency Shelter</h3>
+
+                <p>
+
+                    Help provide temporary housing,
+                    blankets, and essential supplies.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-truck-medical"></i>
+
+                <h3>Medical Aid</h3>
+
+                <p>
+
+                    Support emergency healthcare,
+                    medicines, and rescue teams.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-hand-holding-heart"></i>
+
+                <h3>Community Recovery</h3>
+
+                <p>
+
+                    Help rebuild homes, schools,
+                    and restore affected communities.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    PART 1 END
+==========================================================-->
+
+
+
+<!--=========================================================
+    DONATION SECTION
+==========================================================-->
+
+<section id="donate-now" class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Make a Donation</h2>
+
+            <p>
+
+                Every contribution, big or small, helps us
+                provide immediate relief and long-term recovery
+                support to disaster-affected communities.
+
+            </p>
+
+        </div>
+
+        <div class="donation-grid">
+
+            <!-- Donation Form -->
+
+            <div class="donation-form animate-on-scroll">
+
+                <form id="donationForm">
+
+                    <div class="form-group">
+
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Email Address</label>
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Phone Number</label>
+
+                        <input
+                            type="tel"
+                            name="phone"
+                            placeholder="+91 XXXXX XXXXX"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Select Donation Amount</label>
+
+                        <div class="amount-grid">
+
+                            <button type="button" class="amount-btn">₹500</button>
+                            <button type="button" class="amount-btn">₹1,000</button>
+                            <button type="button" class="amount-btn">₹2,500</button>
+                            <button type="button" class="amount-btn">₹5,000</button>
+                            <button type="button" class="amount-btn">₹10,000</button>
+                            <button type="button" class="amount-btn">Custom</button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Custom Amount</label>
+
+                        <input
+                            type="number"
+                            name="amount"
+                            min="100"
+                            placeholder="Enter donation amount">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Donation Purpose</label>
+
+                        <select name="purpose" required>
+
+                            <option value="">
+                                Select Purpose
+                            </option>
+
+                            <option>Emergency Relief Fund</option>
+
+                            <option>Food Distribution</option>
+
+                            <option>Medical Assistance</option>
+
+                            <option>Emergency Shelter</option>
+
+                            <option>Education Recovery</option>
+
+                            <option>General Donation</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Message (Optional)</label>
+
+                        <textarea
+                            rows="5"
+                            placeholder="Leave a message..."></textarea>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+
+                        Donate Securely
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Donation Information -->
+
+            <div class="donation-info animate-on-scroll">
+
+                <h3>
+
+                    Your Donation Supports
+
+                </h3>
+
+                <div class="benefit-list">
+
+                    <div class="benefit-item">
+
+                        <i class="fa-solid fa-bowl-food"></i>
+
+                        <div>
+
+                            <h4>Emergency Food</h4>
+
+                            <p>
+
+                                Nutritious meals for affected
+                                families and rescue workers.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                        <div>
+
+                            <h4>Clean Drinking Water</h4>
+
+                            <p>
+
+                                Safe drinking water and hygiene
+                                kits for disaster victims.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i class="fa-solid fa-briefcase-medical"></i>
+
+                        <div>
+
+                            <h4>Medical Care</h4>
+
+                            <p>
+
+                                Medicines, ambulances,
+                                first-aid kits, and healthcare.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i class="fa-solid fa-house-chimney"></i>
+
+                        <div>
+
+                            <h4>Temporary Shelter</h4>
+
+                            <p>
+
+                                Tents, blankets, clothing,
+                                and essential relief materials.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    IMPACT STATISTICS
+==========================================================-->
+
+<section id="impact" class="stats-section">
+
+    <div class="container stats-grid">
+
+        <div class="stat-card">
+
+            <h2>₹15 Cr+</h2>
+
+            <p>Total Donations Raised</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>2,50,000+</h2>
+
+            <p>People Supported</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>850+</h2>
+
+            <p>Relief Operations</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>28</h2>
+
+            <p>States Assisted</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    DONATION CATEGORIES
+==========================================================-->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Relief Fund Categories</h2>
+
+            <p>
+
+                Choose where you want your contribution
+                to make the greatest impact.
+
+            </p>
+
+        </div>
+
+        <div class="cards-grid">
+
+            <div class="card">
+
+                <i class="fa-solid fa-hand-holding-medical"></i>
+
+                <h3>Medical Relief</h3>
+
+                <p>
+
+                    Support hospitals, ambulances,
+                    medicines, and emergency treatment.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-house-crack"></i>
+
+                <h3>Rehabilitation</h3>
+
+                <p>
+
+                    Help rebuild homes,
+                    schools, and public facilities.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <h3>Emergency Logistics</h3>
+
+                <p>
+
+                    Transport relief supplies,
+                    rescue equipment, and volunteers.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-children"></i>
+
+                <h3>Child Welfare</h3>
+
+                <p>
+
+                    Protect children with food,
+                    healthcare, education, and shelter.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    END OF PART 2
+==========================================================-->
+
+
+
+<!--=========================================================
+    DONOR TESTIMONIALS
+==========================================================-->
+
+<section class="section testimonials-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>What Our Donors Say</h2>
+
+            <p>
+
+                Thousands of generous individuals and organizations
+                continue to support disaster relief efforts across
+                the country.
+
+            </p>
+
+        </div>
+
+        <div class="cards-grid">
+
+            <div class="card">
+
+                <p>
+
+                    "Knowing that my contribution directly helped
+                    families affected by floods gave me confidence
+                    that every donation truly matters."
+
+                </p>
+
+                <h4>— Rahul Verma</h4>
+
+            </div>
+
+            <div class="card">
+
+                <p>
+
+                    "The transparency and regular updates about
+                    relief operations encouraged our company to
+                    become a long-term donor."
+
+                </p>
+
+                <h4>— Priya Sharma</h4>
+
+            </div>
+
+            <div class="card">
+
+                <p>
+
+                    "It is inspiring to see how quickly emergency
+                    aid reaches affected communities through this
+                    platform."
+
+                </p>
+
+                <h4>— Arjun Reddy</h4>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    DONATION IMPACT TIMELINE
+==========================================================-->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>How Your Donation Creates Impact</h2>
+
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+
+                </div>
+
+                <div class="timeline-content">
+
+                    <h3>Step 1 — Donation Received</h3>
+
+                    <p>
+
+                        Your secure contribution is received and
+                        allocated to the selected disaster relief
+                        program.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+
+                    <i class="fa-solid fa-box-open"></i>
+
+                </div>
+
+                <div class="timeline-content">
+
+                    <h3>Step 2 — Relief Materials Prepared</h3>
+
+                    <p>
+
+                        Essential supplies such as food, medicine,
+                        water, and emergency kits are prepared.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                </div>
+
+                <div class="timeline-content">
+
+                    <h3>Step 3 — Distribution</h3>
+
+                    <p>
+
+                        Relief teams deliver supplies directly to
+                        disaster-affected communities.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+
+                    <i class="fa-solid fa-house-circle-check"></i>
+
+                </div>
+
+                <div class="timeline-content">
+
+                    <h3>Step 4 — Community Recovery</h3>
+
+                    <p>
+
+                        Donations continue supporting rebuilding,
+                        rehabilitation, and long-term recovery.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    TRANSPARENCY
+==========================================================-->
+
+<section class="section transparency-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Transparency & Accountability</h2>
+
+        </div>
+
+        <div class="cards-grid">
+
+            <div class="card">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                <h3>Fund Utilization</h3>
+
+                <p>
+
+                    Regular reports provide a clear overview of
+                    how donated funds are allocated.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-file-circle-check"></i>
+
+                <h3>Verified Operations</h3>
+
+                <p>
+
+                    Relief activities are documented and monitored
+                    to improve accountability.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <h3>Secure Donations</h3>
+
+                <p>
+
+                    Donations are processed through secure payment
+                    gateways with encrypted transactions.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    FAQ
+==========================================================-->
+
+<section class="section faq-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Is my donation secure?
+
+                </h3>
+
+                <p>
+
+                    Yes. Donations should be processed through
+                    secure payment gateways using encrypted
+                    connections.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Can I choose where my donation is used?
+
+                </h3>
+
+                <p>
+
+                    Yes. You can select a donation category such
+                    as medical aid, food support, shelter, or
+                    general disaster relief.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Will I receive a receipt?
+
+                </h3>
+
+                <p>
+
+                    A donation receipt can be sent to your
+                    registered email after successful payment.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Can organizations donate?
+
+                </h3>
+
+                <p>
+
+                    Yes. Individuals, businesses, NGOs, and other
+                    organizations are welcome to contribute.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    PARTNER ORGANIZATIONS
+==========================================================-->
+
+<section class="section partners-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Our Partners</h2>
+
+            <p>
+
+                Working together with humanitarian organizations,
+                volunteers, healthcare providers, and emergency
+                response teams.
+
+            </p>
+
+        </div>
+
+        <div class="partner-grid">
+
+            <div class="partner-card">
+                <i class="fa-solid fa-building"></i>
+                <h3>NGOs</h3>
+            </div>
+
+            <div class="partner-card">
+                <i class="fa-solid fa-hospital"></i>
+                <h3>Hospitals</h3>
+            </div>
+
+            <div class="partner-card">
+                <i class="fa-solid fa-truck-medical"></i>
+                <h3>Emergency Services</h3>
+            </div>
+
+            <div class="partner-card">
+                <i class="fa-solid fa-school"></i>
+                <h3>Educational Institutions</h3>
+            </div>
+
+            <div class="partner-card">
+                <i class="fa-solid fa-globe"></i>
+                <h3>Community Organizations</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    END OF PART 3
+==========================================================-->
+
+
+
+<!--=========================================================
+    CALL TO ACTION
+==========================================================-->
+
+<section class="section cta-section">
+
+    <div class="container">
+
+        <div class="cta-box animate-on-scroll">
+
+            <h2>
+
+                Together We Can Rebuild Lives
+
+            </h2>
+
+            <p>
+
+                Your generosity provides hope, relief, and
+                recovery to families affected by disasters.
+                Every contribution makes a meaningful impact.
+
+            </p>
+
+            <div class="cta-buttons">
+
+                <a href="#donate-now"
+                   class="btn btn-primary">
+
+                    Donate Today
+
+                </a>
+
+                <a href="volunteers.html"
+                   class="btn btn-outline">
+
+                    Become a Volunteer
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    NEWSLETTER
+==========================================================-->
+
+<section class="newsletter">
+
+    <div class="container">
+
+        <div class="newsletter-content">
+
+            <h2>
+
+                Stay Connected
+
+            </h2>
+
+            <p>
+
+                Subscribe to receive disaster updates,
+                emergency alerts, donation campaigns,
+                and volunteer opportunities.
+
+            </p>
+
+            <form id="newsletterForm" class="newsletter-form">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary">
+
+                    Subscribe
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    FOOTER
+==========================================================-->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+
+                <h3>
+
+                    DisasterCare
+
+                </h3>
+
+                <p>
+
+                    Dedicated to disaster preparedness,
+                    emergency response, humanitarian relief,
+                    and community recovery.
+
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="disasters.html">Disasters</a></li>
+
+                    <li><a href="alerts.html">Alerts</a></li>
+
+                    <li><a href="volunteers.html">Volunteers</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+
+                    Emergency Numbers
+
+                </h3>
+
+                <ul>
+
+                    <li>🚨 National Emergency : 112</li>
+
+                    <li>🚑 Ambulance : 108</li>
+
+                    <li>🚒 Fire Service : 101</li>
+
+                    <li>🚓 Police : 100</li>
+
+                    <li>☎ Disaster Helpline : 1078</li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+
+                    Follow Us
+
+                </h3>
+
+                <div class="social-links">
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+
+                    <a href="#"><i class="fab fa-github"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 DisasterCare.
+                All Rights Reserved.
+
+            </p>
+
+            <p>
+
+                Designed with ❤️ for Disaster Preparedness &
+                Emergency Response.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!--=========================================================
+    JAVASCRIPT FILES
+==========================================================-->
+
+<script src="assets/js/utils.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/chatbot.js"></script>
+
+</body>
+
+</html>

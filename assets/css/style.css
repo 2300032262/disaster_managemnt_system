@@ -1,0 +1,2387 @@
+/*=========================================================
+  DISASTER MANAGEMENT SYSTEM
+  style.css - PART 1
+=========================================================*/
+
+/*==============================
+    CSS RESET
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:var(--font-primary);
+
+    background:var(--body-bg);
+
+    color:var(--text-primary);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+}
+
+/*==============================
+    SCROLLBAR
+==============================*/
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#eeeeee;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/*==============================
+    SELECTION
+==============================*/
+
+::selection{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/*==============================
+    IMAGES
+==============================*/
+
+img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+/*==============================
+    LINKS
+==============================*/
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+    transition:var(--transition);
+
+}
+
+/*==============================
+    LIST
+==============================*/
+
+ul{
+
+    list-style:none;
+
+}
+
+/*==============================
+    BUTTON
+==============================*/
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+/*==============================
+    INPUTS
+==============================*/
+
+input,
+textarea,
+select{
+
+    outline:none;
+
+    border:none;
+
+    font-family:inherit;
+
+}
+
+/*==============================
+    CONTAINER
+==============================*/
+
+.container{
+
+    width:min(1320px,92%);
+
+    margin:auto;
+
+}
+
+/*==============================
+    SECTION
+==============================*/
+
+section{
+
+    padding:80px 0;
+
+}
+
+/*==============================
+    HEADINGS
+==============================*/
+
+h1{
+
+    font-size:4rem;
+
+    font-weight:800;
+
+    line-height:1.15;
+
+}
+
+h2{
+
+    font-size:2.6rem;
+
+    font-weight:700;
+
+}
+
+h3{
+
+    font-size:1.4rem;
+
+    font-weight:600;
+
+}
+
+h4{
+
+    font-size:1.1rem;
+
+}
+
+p{
+
+    color:var(--text-secondary);
+
+    font-size:1rem;
+
+}
+
+/*==============================
+    SECTION TITLE
+==============================*/
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title span{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:#ffe6e6;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+.section-title h2{
+
+    margin-bottom:15px;
+
+}
+
+.section-title p{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+/*==============================
+    BUTTONS
+==============================*/
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+}
+
+.btn-danger{
+
+    background:#d32f2f;
+
+    color:#fff;
+
+}
+
+.btn-danger:hover{
+
+    background:#b71c1c;
+
+}
+
+.btn-success{
+
+    background:#2e7d32;
+
+    color:#fff;
+
+}
+
+.btn-success:hover{
+
+    background:#1b5e20;
+
+}
+
+.btn-outline{
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+}
+
+.btn-outline:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/*==============================
+    ICON BUTTON
+==============================*/
+
+.icon-btn{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.3s;
+
+}
+
+.icon-btn:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/*==============================
+    PRELOADER
+==============================*/
+
+#preloader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#ffffff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    z-index:99999;
+
+}
+
+.loader{
+
+    width:70px;
+
+    height:70px;
+
+    border:8px solid #eeeeee;
+
+    border-top:8px solid var(--primary);
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*==============================
+    SCROLL BAR
+==============================*/
+
+#progressBar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:0;
+
+    height:5px;
+
+    background:var(--primary);
+
+    z-index:9999;
+
+}
+
+/*==============================
+    ALERT BAR
+==============================*/
+
+.top-alert{
+
+    background:var(--danger);
+
+    color:#fff;
+
+    padding:10px 0;
+
+    font-size:.95rem;
+
+}
+
+.top-alert-content{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.top-alert-content i{
+
+    font-size:1.2rem;
+
+}
+
+.top-alert marquee{
+
+    width:100%;
+
+}
+
+/*==============================
+    HEADER
+==============================*/
+
+.header{
+
+    position:sticky;
+
+    top:0;
+
+    width:100%;
+
+    background:#ffffff;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+    z-index:999;
+
+}
+
+/*==============================
+    NAVBAR
+==============================*/
+
+.navbar{
+
+    height:80px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:1.7rem;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.logo i{
+
+    font-size:2rem;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+}
+
+.nav-links a{
+
+    font-weight:500;
+
+    position:relative;
+
+}
+
+.nav-links a:hover,
+
+.nav-links a.active{
+
+    color:var(--primary);
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after,
+
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.mobile-menu{
+
+    display:none;
+
+}
+
+/*==============================
+    HERO
+==============================*/
+
+.hero{
+
+    padding:100px 0;
+
+    background:linear-gradient(135deg,#fff5f5,#f8fbff);
+
+}
+
+.hero-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.hero-badge{
+
+    display:inline-block;
+
+    background:#ffe7e7;
+
+    color:var(--primary);
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    margin-bottom:35px;
+
+    font-size:1.08rem;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+
+}
+
+.hero-stats{
+
+    display:flex;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.stat-box{
+
+    background:#ffffff;
+
+    padding:20px 30px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.stat-box h2{
+
+    color:var(--primary);
+
+    margin-bottom:8px;
+
+}
+
+/*=========================================================
+  DISASTER MANAGEMENT SYSTEM
+  style.css - PART 2
+  Quick Actions • Disaster Categories • Alerts
+  Weather • Statistics • Safety Tips
+=========================================================*/
+
+/*==============================
+    QUICK ACTIONS
+==============================*/
+
+.quick-actions{
+
+    background:var(--white);
+
+}
+
+.action-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+}
+
+.action-card{
+
+    background:var(--card-bg);
+
+    padding:35px 25px;
+
+    border-radius:var(--card-radius);
+
+    text-align:center;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+    cursor:pointer;
+
+}
+
+.action-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.action-card i{
+
+    width:80px;
+
+    height:80px;
+
+    line-height:80px;
+
+    border-radius:50%;
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    font-size:2rem;
+
+    margin-bottom:20px;
+
+}
+
+.action-card h3{
+
+    margin-bottom:10px;
+
+}
+
+/*==============================
+    DISASTER CATEGORIES
+==============================*/
+
+.disaster-categories{
+
+    background:#f8fafc;
+
+}
+
+.category-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.category-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.35s;
+
+}
+
+.category-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.category-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    font-size:2.2rem;
+
+    margin-bottom:25px;
+
+}
+
+.category-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.category-card p{
+
+    margin-bottom:25px;
+
+}
+
+.btn-small{
+
+    display:inline-block;
+
+    padding:12px 25px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.btn-small:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/*==============================
+    LIVE ALERTS
+==============================*/
+
+.live-alerts{
+
+    background:#fff;
+
+}
+
+.alerts-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+.alert-card{
+
+    position:relative;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    color:#fff;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+}
+
+.alert-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.alert-card.high{
+
+    background:linear-gradient(135deg,#d32f2f,#ff5252);
+
+}
+
+.alert-card.medium{
+
+    background:linear-gradient(135deg,#fb8c00,#ffca28);
+
+}
+
+.alert-card.low{
+
+    background:linear-gradient(135deg,#2e7d32,#66bb6a);
+
+}
+
+.badge{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.25);
+
+    font-size:.8rem;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.alert-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.alert-card p{
+
+    color:#fff;
+
+    margin-bottom:20px;
+
+}
+
+.location{
+
+    display:inline-block;
+
+    font-weight:600;
+
+}
+
+/*==============================
+    WEATHER
+==============================*/
+
+.weather{
+
+    background:var(--gradient-blue);
+
+    color:#fff;
+
+}
+
+.weather-box{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+}
+
+.weather-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.weather-left i{
+
+    font-size:4rem;
+
+}
+
+.weather-left h2{
+
+    color:#fff;
+
+}
+
+.weather-right{
+
+    text-align:right;
+
+}
+
+.weather-right h3{
+
+    font-size:3rem;
+
+    color:#fff;
+
+}
+
+.weather-right p{
+
+    color:#fff;
+
+}
+
+.weather-right span{
+
+    display:block;
+
+    margin-top:10px;
+
+}
+
+/*==============================
+    STATISTICS
+==============================*/
+
+.statistics{
+
+    background:#f8fafc;
+
+}
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.stat-card{
+
+    background:#fff;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.stat-card h2{
+
+    color:var(--primary);
+
+    font-size:3rem;
+
+    margin-bottom:12px;
+
+}
+
+/*==============================
+    SAFETY TIPS
+==============================*/
+
+.safety-tips{
+
+    background:#fff;
+
+}
+
+.tips-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.tip-card{
+
+    background:#f9fafb;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow-xs);
+
+    transition:.3s;
+
+}
+
+.tip-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.tip-card i{
+
+    font-size:2.5rem;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.tip-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.tip-card p{
+
+    margin-bottom:0;
+
+}
+
+/*==============================
+    SHELTERS
+==============================*/
+
+.shelters{
+
+    background:#f5f7fb;
+
+}
+
+.shelter-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+.shelter-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.35s;
+
+}
+
+.shelter-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.shelter-icon{
+
+    width:85px;
+
+    height:85px;
+
+    border-radius:50%;
+
+    background:var(--gradient-green);
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:2rem;
+
+    margin-bottom:25px;
+
+}
+
+.shelter-card h3{
+
+    margin-bottom:12px;
+
+}
+
+.shelter-card p{
+
+    margin-bottom:18px;
+
+}
+
+.shelter-card ul{
+
+    margin-bottom:25px;
+
+}
+
+.shelter-card li{
+
+    margin-bottom:10px;
+
+    color:var(--text-secondary);
+
+}
+
+/*==============================
+    VOLUNTEER
+==============================*/
+
+.volunteers{
+
+    background:#fff;
+
+}
+
+.volunteer-wrapper{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.volunteer-content span{
+
+    display:inline-block;
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.volunteer-content h2{
+
+    margin-bottom:20px;
+
+}
+
+.volunteer-content p{
+
+    margin-bottom:25px;
+
+}
+
+.volunteer-content ul{
+
+    margin-bottom:30px;
+
+}
+
+.volunteer-content li{
+
+    margin-bottom:12px;
+
+    color:var(--text-secondary);
+
+}
+
+.volunteer-image img{
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+
+/*=========================================================
+  DISASTER MANAGEMENT SYSTEM
+  style.css - PART 3
+=========================================================*/
+
+/*==============================
+    DONATION SECTION
+==============================*/
+
+.donation{
+
+    background:var(--light);
+
+}
+
+.donation-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.donation-card{
+
+    background:#fff;
+
+    padding:35px 25px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+}
+
+.donation-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.donation-card i{
+
+    width:80px;
+
+    height:80px;
+
+    line-height:80px;
+
+    border-radius:50%;
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    font-size:2rem;
+
+    margin-bottom:20px;
+
+}
+
+.donation-card h3{
+
+    margin-bottom:15px;
+
+}
+
+/*==============================
+    TESTIMONIALS
+==============================*/
+
+.testimonials{
+
+    background:#fff;
+
+}
+
+.testimonial-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+.testimonial-card{
+
+    background:#f8f9fa;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.3s;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.testimonial-card p{
+
+    font-style:italic;
+
+    margin-bottom:20px;
+
+}
+
+.testimonial-card h4{
+
+    color:var(--primary);
+
+}
+
+/*==============================
+    FAQ
+==============================*/
+
+.faq{
+
+    background:var(--light);
+
+}
+
+.faq-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.faq-item{
+
+    background:#fff;
+
+    margin-bottom:20px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:var(--shadow-xs);
+
+}
+
+.faq-item h3{
+
+    margin-bottom:15px;
+
+    color:var(--primary);
+
+}
+
+/*==============================
+    NEWSLETTER
+==============================*/
+
+.newsletter{
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+}
+
+.newsletter-box{
+
+    text-align:center;
+
+}
+
+.newsletter-box h2{
+
+    color:#fff;
+
+    margin-bottom:20px;
+
+}
+
+.newsletter-box p{
+
+    color:#fff;
+
+    margin-bottom:30px;
+
+}
+
+.newsletter form{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.newsletter input{
+
+    width:400px;
+
+    max-width:100%;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:none;
+
+}
+
+/*==============================
+    CONTACT
+==============================*/
+
+.contact{
+
+    background:#fff;
+
+}
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1.2fr;
+
+    gap:50px;
+
+}
+
+.contact-info{
+
+    display:grid;
+
+    gap:20px;
+
+}
+
+.contact-card{
+
+    background:#f8f9fa;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow-xs);
+
+}
+
+.contact-card i{
+
+    font-size:2rem;
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.contact-form{
+
+    background:#f8f9fa;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+.contact-form input,
+
+.contact-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    background:#fff;
+
+    font-size:1rem;
+
+}
+
+.contact-form textarea{
+
+    resize:vertical;
+
+}
+
+/*==============================
+    FOOTER
+==============================*/
+
+.footer{
+
+    background:var(--footer-bg);
+
+    color:#fff;
+
+    padding:80px 0 30px;
+
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:40px;
+
+    margin-bottom:40px;
+
+}
+
+.footer-logo{
+
+    color:#fff;
+
+    margin-bottom:20px;
+
+}
+
+.footer-column p{
+
+    color:#d1d5db;
+
+    margin-bottom:20px;
+
+}
+
+.footer-column h3{
+
+    margin-bottom:20px;
+
+    color:#fff;
+
+}
+
+.footer-column ul li{
+
+    margin-bottom:12px;
+
+}
+
+.footer-column ul li a{
+
+    color:#d1d5db;
+
+    transition:.3s;
+
+}
+
+.footer-column ul li a:hover{
+
+    color:#fff;
+
+    padding-left:5px;
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.social-icons a{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,255,255,.1);
+
+    border-radius:50%;
+
+    transition:.3s;
+
+}
+
+.social-icons a:hover{
+
+    background:var(--primary);
+
+}
+
+.footer-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.footer-form input{
+
+    padding:14px;
+
+    border-radius:8px;
+
+    border:none;
+
+}
+
+.footer-bottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    padding-top:25px;
+
+}
+
+.footer-links{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.footer-links a{
+
+    color:#d1d5db;
+
+}
+
+.footer-links a:hover{
+
+    color:#fff;
+
+}
+
+/*==============================
+    SCROLL TOP BUTTON
+==============================*/
+
+.scroll-top{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:1.2rem;
+
+    box-shadow:var(--shadow-lg);
+
+    cursor:pointer;
+
+    z-index:999;
+
+    transition:.3s;
+
+}
+
+.scroll-top:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*==============================
+    FLOATING SOS BUTTON
+==============================*/
+
+.floating-sos{
+
+    position:fixed;
+
+    left:25px;
+
+    bottom:25px;
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:var(--danger);
+
+    color:#fff;
+
+    font-size:1.5rem;
+
+    box-shadow:var(--shadow-lg);
+
+    animation:pulse 2s infinite;
+
+    z-index:999;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+        box-shadow:0 0 0 0 rgba(211,47,47,.7);
+
+    }
+
+    70%{
+
+        transform:scale(1.08);
+
+        box-shadow:0 0 0 18px rgba(211,47,47,0);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        box-shadow:0 0 0 0 rgba(211,47,47,0);
+
+    }
+
+}
+
+
+/*=========================================================
+  DISASTER MANAGEMENT SYSTEM
+  style.css - PART 4 (FINAL)
+=========================================================*/
+
+/*==============================
+    UTILITY CLASSES
+==============================*/
+
+.text-center{
+    text-align:center;
+}
+
+.text-left{
+    text-align:left;
+}
+
+.text-right{
+    text-align:right;
+}
+
+.d-flex{
+    display:flex;
+}
+
+.d-grid{
+    display:grid;
+}
+
+.align-center{
+    align-items:center;
+}
+
+.justify-center{
+    justify-content:center;
+}
+
+.justify-between{
+    justify-content:space-between;
+}
+
+.flex-column{
+    flex-direction:column;
+}
+
+.flex-wrap{
+    flex-wrap:wrap;
+}
+
+.w-100{
+    width:100%;
+}
+
+.h-100{
+    height:100%;
+}
+
+.rounded{
+    border-radius:var(--radius-md);
+}
+
+.shadow{
+    box-shadow:var(--shadow-md);
+}
+
+.hidden{
+    display:none !important;
+}
+
+.visible{
+    display:block !important;
+}
+
+/*==============================
+    MARGIN UTILITIES
+==============================*/
+
+.mt-10{margin-top:10px;}
+.mt-20{margin-top:20px;}
+.mt-30{margin-top:30px;}
+.mt-40{margin-top:40px;}
+.mt-50{margin-top:50px;}
+
+.mb-10{margin-bottom:10px;}
+.mb-20{margin-bottom:20px;}
+.mb-30{margin-bottom:30px;}
+.mb-40{margin-bottom:40px;}
+.mb-50{margin-bottom:50px;}
+
+.pt-50{padding-top:50px;}
+.pb-50{padding-bottom:50px;}
+
+/*==============================
+    CARD HOVER EFFECT
+==============================*/
+
+.card-hover{
+    transition:var(--transition);
+}
+
+.card-hover:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow-lg);
+}
+
+/*==============================
+    FADE ANIMATION
+==============================*/
+
+.fade-in{
+    animation:fadeIn .8s ease forwards;
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==============================
+    SLIDE UP
+==============================*/
+
+.slide-up{
+    animation:slideUp .8s ease;
+}
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==============================
+    FLOATING EFFECT
+==============================*/
+
+.float{
+
+    animation:floating 4s ease-in-out infinite;
+
+}
+
+@keyframes floating{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+/*==============================
+    DARK MODE
+==============================*/
+
+body.dark{
+
+    background:#0f172a;
+
+    color:#f8fafc;
+
+}
+
+body.dark .header,
+body.dark .category-card,
+body.dark .action-card,
+body.dark .shelter-card,
+body.dark .tip-card,
+body.dark .testimonial-card,
+body.dark .faq-item,
+body.dark .contact-form,
+body.dark .contact-card,
+body.dark .stat-card{
+
+    background:#1e293b;
+    color:#ffffff;
+
+}
+
+body.dark p{
+
+    color:#d1d5db;
+
+}
+
+body.dark .nav-links a{
+
+    color:#f8fafc;
+
+}
+
+body.dark .footer{
+
+    background:#020617;
+
+}
+
+/*==============================
+    FORM FOCUS
+==============================*/
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    border:1px solid var(--primary);
+
+    box-shadow:0 0 0 4px rgba(211,47,47,.15);
+
+}
+
+/*==============================
+    BUTTON ACTIVE
+==============================*/
+
+.btn:active{
+
+    transform:scale(.96);
+
+}
+
+/*==============================
+    IMAGE EFFECT
+==============================*/
+
+img{
+
+    transition:.4s;
+
+}
+
+img:hover{
+
+    transform:scale(1.02);
+
+}
+
+/*==============================
+    LOADER HIDE
+==============================*/
+
+#preloader.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.5s;
+
+}
+
+/*==============================
+    SCROLL TO TOP
+==============================*/
+
+.scroll-top.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+.scroll-top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/*==============================
+    GLASS EFFECT
+==============================*/
+
+.glass{
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.15);
+
+    border:1px solid rgba(255,255,255,.2);
+
+}
+
+/*==============================
+    SECTION SPACING
+==============================*/
+
+.section-padding{
+
+    padding:100px 0;
+
+}
+
+/*==============================
+    BORDER HELPERS
+==============================*/
+
+.border{
+
+    border:1px solid #ddd;
+
+}
+
+.border-primary{
+
+    border:2px solid var(--primary);
+
+}
+
+/*==============================
+    TEXT COLORS
+==============================*/
+
+.text-primary{
+
+    color:var(--primary);
+
+}
+
+.text-success{
+
+    color:var(--success);
+
+}
+
+.text-danger{
+
+    color:var(--danger);
+
+}
+
+.text-warning{
+
+    color:var(--warning);
+
+}
+
+/*==============================
+    BACKGROUND HELPERS
+==============================*/
+
+.bg-primary{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+.bg-light{
+
+    background:#f8f9fa;
+
+}
+
+.bg-dark{
+
+    background:#111827;
+
+    color:#fff;
+
+}
+
+/*==============================
+    ACCESSIBILITY
+==============================*/
+
+:focus-visible{
+
+    outline:3px solid var(--primary);
+
+    outline-offset:3px;
+
+}
+
+/*==============================
+    PRINT STYLE
+==============================*/
+
+@media print{
+
+    .header,
+    .footer,
+    .scroll-top,
+    .floating-sos,
+    #preloader{
+
+        display:none !important;
+
+    }
+
+    body{
+
+        background:#fff;
+        color:#000;
+
+    }
+
+}
+
+/*==============================
+    END OF FILE
+==============================*/

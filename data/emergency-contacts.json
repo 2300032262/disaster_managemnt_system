@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "name": "National Emergency",
+      "number": "112",
+      "description": "Immediate police, fire, and medical response",
+      "icon": "fa-phone-volume",
+      "color": "danger"
+    },
+    {
+      "name": "Medical Helpline",
+      "number": "108",
+      "description": "Emergency ambulance and medical assistance",
+      "icon": "fa-ambulance",
+      "color": "warning"
+    },
+    {
+      "name": "Women Helpline",
+      "number": "181",
+      "description": "Support for women in distress",
+      "icon": "fa-hands-helping",
+      "color": "info"
+    }
+  ]
+}

@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--=========================================================
+        META INFORMATION
+    ==========================================================-->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Join our Disaster Management volunteer network and help communities during emergencies.">
+
+    <meta name="keywords"
+          content="Volunteer, Disaster Management, Emergency Response, Relief, Rescue">
+
+    <meta name="author"
+          content="Disaster Management System">
+
+    <title>Volunteers | Disaster Management System</title>
+
+    <!--=========================================================
+        FAVICON
+    ==========================================================-->
+
+    <link rel="icon"
+          href="assets/images/favicon.png">
+
+    <!--=========================================================
+        GOOGLE FONTS
+    ==========================================================-->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!--=========================================================
+        FONT AWESOME
+    ==========================================================-->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!--=========================================================
+        CSS FILES
+    ==========================================================-->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+</head>
+
+<body>
+
+<!--=========================================================
+    HEADER
+==========================================================-->
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="index.html" class="logo">
+
+            <i class="fa-solid fa-shield-heart"></i>
+
+            <span>DisasterCare</span>
+
+        </a>
+
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="disasters.html">Disasters</a></li>
+
+                <li><a href="alerts.html">Alerts</a></li>
+
+                <li><a href="emergency.html">Emergency</a></li>
+
+                <li><a href="shelters.html">Shelters</a></li>
+
+                <li><a href="volunteers.html" class="active">
+                    Volunteers
+                </a></li>
+
+                <li><a href="donate.html">
+                    Donate
+                </a></li>
+
+                <li><a href="contact.html">
+                    Contact
+                </a></li>
+
+            </ul>
+
+            <button class="mobile-menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!--=========================================================
+    HERO SECTION
+==========================================================-->
+
+<section class="hero volunteer-hero">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content animate-on-scroll">
+
+            <span class="section-tag">
+
+                🤝 Volunteer Network
+
+            </span>
+
+            <h1>
+
+                Become a Hero.
+                <br>
+                Help Save Lives.
+
+            </h1>
+
+            <p>
+
+                Join thousands of dedicated volunteers working
+                together to provide emergency assistance,
+                disaster relief, rescue support, food distribution,
+                medical aid, and community recovery.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#registration"
+                   class="btn btn-primary">
+
+                    Join Now
+
+                </a>
+
+                <a href="#roles"
+                   class="btn btn-outline">
+
+                    Explore Roles
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image animate-on-scroll">
+
+            <img src="assets/images/volunteer-hero.png"
+                 alt="Disaster Management Volunteers">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    PART 1 END
+==========================================================-->
+
+
+<!--=========================================================
+    VOLUNTEER REGISTRATION
+==========================================================-->
+
+<section id="registration" class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Become a Volunteer</h2>
+
+            <p>
+
+                Register today and become part of our emergency
+                response network helping communities before,
+                during, and after disasters.
+
+            </p>
+
+        </div>
+
+        <div class="volunteer-grid">
+
+            <!-- Registration Form -->
+
+            <div class="volunteer-form animate-on-scroll">
+
+                <form id="volunteerForm">
+
+                    <div class="form-group">
+
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Email Address</label>
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Phone Number</label>
+
+                        <input
+                            type="tel"
+                            name="phone"
+                            placeholder="+91 XXXXX XXXXX"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>City</label>
+
+                        <input
+                            type="text"
+                            name="city"
+                            placeholder="Your city"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Preferred Role</label>
+
+                        <select name="role" required>
+
+                            <option value="">
+                                Select Role
+                            </option>
+
+                            <option>
+                                Search & Rescue
+                            </option>
+
+                            <option>
+                                Medical Support
+                            </option>
+
+                            <option>
+                                Food Distribution
+                            </option>
+
+                            <option>
+                                Shelter Management
+                            </option>
+
+                            <option>
+                                Logistics
+                            </option>
+
+                            <option>
+                                Community Awareness
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Previous Experience
+
+                        </label>
+
+                        <textarea
+                            rows="5"
+                            placeholder="Tell us about your experience..."></textarea>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+
+                        Register as Volunteer
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Benefits -->
+
+            <div class="volunteer-benefits animate-on-scroll">
+
+                <h3>
+
+                    Why Volunteer?
+
+                </h3>
+
+                <div class="benefit-list">
+
+                    <div class="benefit-item">
+
+                        <i class="fa-solid fa-heart"></i>
+
+                        <div>
+
+                            <h4>Save Lives</h4>
+
+                            <p>
+
+                                Help people during emergencies
+                                and disasters.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                        <div>
+
+                            <h4>Professional Training</h4>
+
+                            <p>
+
+                                Receive disaster preparedness
+                                and rescue training.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <div>
+
+                            <h4>Community Impact</h4>
+
+                            <p>
+
+                                Work with experienced emergency
+                                response teams.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i class="fa-solid fa-award"></i>
+
+                        <div>
+
+                            <h4>Recognition</h4>
+
+                            <p>
+
+                                Earn volunteer certificates
+                                and appreciation awards.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    VOLUNTEER STATISTICS
+==========================================================-->
+
+<section class="stats-section">
+
+    <div class="container stats-grid">
+
+        <div class="stat-card">
+
+            <h2>12,500+</h2>
+
+            <p>Registered Volunteers</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>350+</h2>
+
+            <p>Emergency Missions</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>1.2M+</h2>
+
+            <p>People Assisted</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>28</h2>
+
+            <p>States Covered</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    VOLUNTEER OPPORTUNITIES
+==========================================================-->
+
+<section id="roles" class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Volunteer Opportunities</h2>
+
+            <p>
+
+                Choose a role that matches your skills and passion.
+
+            </p>
+
+        </div>
+
+        <div class="cards-grid">
+
+            <div class="card">
+
+                <i class="fa-solid fa-truck-medical"></i>
+
+                <h3>Medical Assistance</h3>
+
+                <p>
+
+                    Support doctors and nurses during emergency
+                    operations.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-person-military-pointing"></i>
+
+                <h3>Search & Rescue</h3>
+
+                <p>
+
+                    Assist professional rescue teams during
+                    disaster response.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-box-open"></i>
+
+                <h3>Relief Distribution</h3>
+
+                <p>
+
+                    Deliver food, water, medicine,
+                    and emergency kits.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-house-circle-check"></i>
+
+                <h3>Shelter Support</h3>
+
+                <p>
+
+                    Help families at temporary shelters and
+                    rehabilitation centres.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    END OF PART 2
+==========================================================-->
+
+<!--=========================================================
+    TRAINING PROGRAMS
+==========================================================-->
+
+<section class="section training-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Volunteer Training Programs</h2>
+
+            <p>
+
+                Every volunteer receives professional disaster
+                preparedness and emergency response training.
+
+            </p>
+
+        </div>
+
+        <div class="cards-grid">
+
+            <div class="card animate-on-scroll">
+
+                <i class="fa-solid fa-kit-medical"></i>
+
+                <h3>First Aid Training</h3>
+
+                <p>
+
+                    Learn CPR, wound care, emergency treatment,
+                    and life-saving techniques.
+
+                </p>
+
+            </div>
+
+            <div class="card animate-on-scroll">
+
+                <i class="fa-solid fa-fire-extinguisher"></i>
+
+                <h3>Fire Safety</h3>
+
+                <p>
+
+                    Fire prevention, evacuation procedures,
+                    extinguisher handling, and rescue methods.
+
+                </p>
+
+            </div>
+
+            <div class="card animate-on-scroll">
+
+                <i class="fa-solid fa-water"></i>
+
+                <h3>Flood Rescue</h3>
+
+                <p>
+
+                    Water rescue techniques, evacuation planning,
+                    and emergency relief operations.
+
+                </p>
+
+            </div>
+
+            <div class="card animate-on-scroll">
+
+                <i class="fa-solid fa-people-carry-box"></i>
+
+                <h3>Relief Operations</h3>
+
+                <p>
+
+                    Distribution of food, water, medicines,
+                    and essential emergency supplies.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    SUCCESS STORIES
+==========================================================-->
+
+<section class="section success-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Volunteer Success Stories</h2>
+
+            <p>
+
+                Our volunteers have made a meaningful impact
+                during disasters across the country.
+
+            </p>
+
+        </div>
+
+        <div class="cards-grid">
+
+            <div class="card">
+
+                <h3>🌊 Flood Relief Mission</h3>
+
+                <p>
+
+                    Over 5,000 families received food,
+                    drinking water, and medical support
+                    within 48 hours.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🌀 Cyclone Rescue</h3>
+
+                <p>
+
+                    Volunteers assisted emergency teams
+                    in safely evacuating vulnerable
+                    communities before landfall.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🏠 Earthquake Recovery</h3>
+
+                <p>
+
+                    Relief camps were established,
+                    providing shelter and essential
+                    supplies to affected families.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    TESTIMONIALS
+==========================================================-->
+
+<section class="section testimonials-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Volunteer Testimonials</h2>
+
+        </div>
+
+        <div class="cards-grid">
+
+            <div class="card">
+
+                <p>
+
+                    "Volunteering helped me develop leadership
+                    skills while making a real difference
+                    during emergencies."
+
+                </p>
+
+                <h4>— Rahul Kumar</h4>
+
+            </div>
+
+            <div class="card">
+
+                <p>
+
+                    "The disaster response training was
+                    professional and prepared me for
+                    real-life rescue situations."
+
+                </p>
+
+                <h4>— Priya Sharma</h4>
+
+            </div>
+
+            <div class="card">
+
+                <p>
+
+                    "Working alongside rescue teams has been
+                    one of the most rewarding experiences
+                    of my life."
+
+                </p>
+
+                <h4>— Arjun Reddy</h4>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    FREQUENTLY ASKED QUESTIONS
+==========================================================-->
+
+<section class="section faq-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Who can become a volunteer?
+
+                </h3>
+
+                <p>
+
+                    Anyone above 18 years of age who is
+                    physically fit and willing to serve
+                    during emergencies.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Is training provided?
+
+                </h3>
+
+                <p>
+
+                    Yes. Every registered volunteer
+                    receives disaster preparedness and
+                    emergency response training.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Is volunteering paid?
+
+                </h3>
+
+                <p>
+
+                    Volunteering is generally unpaid,
+                    but certificates, recognition,
+                    and skill-development opportunities
+                    are provided.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    Can students join?
+
+                </h3>
+
+                <p>
+
+                    Yes. Students who meet the eligibility
+                    requirements are encouraged to participate
+                    in awareness campaigns and relief efforts.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    END OF PART 3
+==========================================================-->
+
+
+<!--=========================================================
+    CALL TO ACTION
+==========================================================-->
+
+<section class="section cta-section">
+
+    <div class="container">
+
+        <div class="cta-box animate-on-scroll">
+
+            <h2>
+
+                Together We Can Save Lives
+
+            </h2>
+
+            <p>
+
+                Every volunteer makes a difference. Join our
+                nationwide disaster response team and help
+                protect communities during emergencies.
+
+            </p>
+
+            <div class="cta-buttons">
+
+                <a href="#registration"
+                   class="btn btn-primary">
+
+                    Become a Volunteer
+
+                </a>
+
+                <a href="contact.html"
+                   class="btn btn-outline">
+
+                    Contact Us
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    NEWSLETTER
+==========================================================-->
+
+<section class="newsletter">
+
+    <div class="container">
+
+        <div class="newsletter-content">
+
+            <h2>
+
+                Stay Updated
+
+            </h2>
+
+            <p>
+
+                Subscribe to receive disaster preparedness
+                tips, volunteer opportunities, and emergency
+                alerts.
+
+            </p>
+
+            <form id="newsletterForm" class="newsletter-form">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary">
+
+                    Subscribe
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+    FOOTER
+==========================================================-->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+
+                <h3>
+
+                    DisasterCare
+
+                </h3>
+
+                <p>
+
+                    Empowering communities through disaster
+                    preparedness, emergency response,
+                    volunteer support, and humanitarian aid.
+
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="disasters.html">Disasters</a></li>
+
+                    <li><a href="alerts.html">Alerts</a></li>
+
+                    <li><a href="shelters.html">Shelters</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+
+                    Emergency Contacts
+
+                </h3>
+
+                <ul>
+
+                    <li>🚨 Emergency: 112</li>
+
+                    <li>🚑 Ambulance: 108</li>
+
+                    <li>🚒 Fire: 101</li>
+
+                    <li>🚓 Police: 100</li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+
+                    Follow Us
+
+                </h3>
+
+                <div class="social-links">
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 DisasterCare. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!--=========================================================
+    JAVASCRIPT FILES
+==========================================================-->
+
+<script src="assets/js/utils.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/chatbot.js"></script>
+
+</body>
+
+</html>

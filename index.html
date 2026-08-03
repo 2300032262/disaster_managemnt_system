@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ==========================================
+         DISASTER MANAGEMENT SYSTEM
+         INDEX.HTML - PART 1
+         ========================================== -->
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Disaster Management System | Emergency Response</title>
+
+    <meta name="description"
+        content="Professional Disaster Management System with emergency alerts, shelters, rescue services, volunteers and disaster preparedness.">
+
+    <meta name="keywords"
+        content="Disaster, Emergency, Flood, Cyclone, Earthquake, Fire, Shelter, Rescue">
+
+    <meta name="author" content="Disaster Management System">
+
+    <meta name="theme-color" content="#d32f2f">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Leaflet CSS -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!--==============================
+        PRELOADER
+    ==============================-->
+
+    <div id="preloader">
+
+        <div class="loader"></div>
+
+        <h2>Loading Disaster Management System...</h2>
+
+    </div>
+
+    <!--==============================
+        SCROLL PROGRESS BAR
+    ==============================-->
+
+    <div id="progressBar"></div>
+
+    <!--==============================
+        EMERGENCY TOP BAR
+    ==============================-->
+
+    <section class="top-alert">
+
+        <div class="container">
+
+            <div class="top-alert-content">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <marquee>
+
+                    🚨 Emergency Helpline : 112 |
+                    Ambulance : 108 |
+                    Fire : 101 |
+                    Police : 100 |
+                    Stay Alert • Stay Safe • Follow Government Instructions
+
+                </marquee>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+        HEADER
+    ==============================-->
+
+    <header class="header">
+
+        <div class="container">
+
+            <nav class="navbar">
+
+                <!-- Logo -->
+
+                <a href="index.html" class="logo">
+
+                    <i class="fa-solid fa-shield-heart"></i>
+
+                    <span>DisasterSafe</span>
+
+                </a>
+
+                <!-- Navigation -->
+
+                <ul class="nav-links">
+
+                    <li><a href="index.html" class="active">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="disasters.html">Disasters</a></li>
+
+                    <li><a href="alerts.html">Alerts</a></li>
+
+                    <li><a href="shelters.html">Shelters</a></li>
+
+                    <li><a href="volunteers.html">Volunteers</a></li>
+
+                    <li><a href="donate.html">Donate</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+                <!-- Right Side -->
+
+                <div class="nav-actions">
+
+                    <button class="icon-btn" type="button" aria-label="Search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </button>
+
+                    <button id="themeToggle"
+                        class="icon-btn"
+                        type="button"
+                        aria-label="Toggle dark mode">
+
+                        <i class="fa-solid fa-moon"></i>
+
+                    </button>
+
+                    
+
+                    <a href="emergency.html"
+                        class="btn btn-danger">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        SOS
+
+                    </a>
+
+                    <button class="mobile-menu" type="button" aria-label="Open mobile menu">
+
+                        <i class="fa-solid fa-bars"></i>
+
+                    </button>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="main-content">
+
+    <!--==========================================
+        HERO SECTION
+    ===========================================-->
+
+    <section class="hero">
+
+        <div class="container hero-grid">
+
+            <!-- Left -->
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+
+                    🚨 Emergency Response System
+
+                </span>
+
+                <h1>
+
+                    Protecting Lives During Every Disaster
+
+                </h1>
+
+                <p>
+
+                    Get live disaster alerts, locate nearby shelters,
+                    contact emergency services, volunteer for rescue
+                    operations, and stay prepared with real-time safety
+                    information.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="alerts.html"
+                        class="btn btn-primary">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        Live Alerts
+
+                    </a>
+
+                    <a href="emergency.html"
+                        class="btn btn-danger">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Emergency Help
+
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat-box">
+
+                        <h2>500+</h2>
+
+                        <p>Shelters</p>
+
+                    </div>
+
+                    <div class="stat-box">
+
+                        <h2>2K+</h2>
+
+                        <p>Volunteers</p>
+
+                    </div>
+
+                    <div class="stat-box">
+
+                        <h2>24×7</h2>
+
+                        <p>Support</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right -->
+
+            <div class="hero-image">
+
+                <img src="assets/images/hero-disaster.png"
+                    alt="Disaster Management">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==========================================
+        QUICK ACTIONS
+    ===========================================-->
+
+    <section class="quick-actions">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Quick Emergency Services</h2>
+
+                <p>Access essential services instantly.</p>
+
+            </div>
+
+            <div class="action-grid">
+
+                <div class="action-card">
+                    <i class="fa-solid fa-house"></i>
+                    <h3>Find Shelter</h3>
+                </div>
+
+                <div class="action-card">
+                    <i class="fa-solid fa-hospital"></i>
+                    <h3>Hospitals</h3>
+                </div>
+
+                <div class="action-card">
+                    <i class="fa-solid fa-truck-medical"></i>
+                    <h3>Ambulance</h3>
+                </div>
+
+                <div class="action-card">
+                    <i class="fa-solid fa-fire-extinguisher"></i>
+                    <h3>Fire Service</h3>
+                </div>
+
+                <div class="action-card">
+                    <i class="fa-solid fa-users"></i>
+                    <h3>Volunteer</h3>
+                </div>
+
+                <div class="action-card">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <h3>Donate</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         PART 2 STARTS HERE
+         (Disaster Categories + Live Alerts + Statistics)
+    ====================================================== -->
+
+
+        <!--======================================================
+        PART 2
+        DISASTER CATEGORIES
+    =======================================================-->
+
+    <section class="disaster-categories" id="disasters">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Disaster Types</span>
+
+                <h2>Be Prepared For Every Situation</h2>
+
+                <p>
+                    Learn about different disasters and follow the recommended
+                    safety procedures.
+                </p>
+
+            </div>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-house-flood-water"></i>
+
+                    </div>
+
+                    <h3>Flood</h3>
+
+                    <p>
+                        Flood preparedness, evacuation routes,
+                        rescue information and safety tips.
+                    </p>
+
+                    <a href="disasters.html" class="btn-small">
+
+                        Learn More
+
+                    </a>
+
+                </div>
+
+                <div class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-wind"></i>
+
+                    </div>
+
+                    <h3>Cyclone</h3>
+
+                    <p>
+
+                        Track cyclone warnings and prepare your
+                        emergency kit before landfall.
+
+                    </p>
+
+                    <a href="disasters.html" class="btn-small">
+
+                        Learn More
+
+                    </a>
+
+                </div>
+
+                <div class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-house-crack"></i>
+
+                    </div>
+
+                    <h3>Earthquake</h3>
+
+                    <p>
+
+                        Drop, Cover and Hold.
+                        Know evacuation plans and emergency contacts.
+
+                    </p>
+
+                    <a href="disasters.html"
+                        class="btn-small">
+
+                        Learn More
+
+                    </a>
+
+                </div>
+
+                <div class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-fire"></i>
+
+                    </div>
+
+                    <h3>Fire</h3>
+
+                    <p>
+
+                        Fire prevention,
+                        emergency exits,
+                        extinguisher usage and rescue support.
+
+                    </p>
+
+                    <a href="disasters.html"
+                        class="btn-small">
+
+                        Learn More
+
+                    </a>
+
+                </div>
+
+                <div class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-water"></i>
+
+                    </div>
+
+                    <h3>Tsunami</h3>
+
+                    <p>
+
+                        Coastal evacuation guidance,
+                        alerts,
+                        shelters and preparedness.
+
+                    </p>
+
+                    <a href="disasters.html"
+                        class="btn-small">
+
+                        Learn More
+
+                    </a>
+
+                </div>
+
+                <div class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-mountain"></i>
+
+                    </div>
+
+                    <h3>Landslide</h3>
+
+                    <p>
+
+                        Stay informed about
+                        vulnerable areas and evacuation procedures.
+
+                    </p>
+
+                    <a href="disasters.html"
+                        class="btn-small">
+
+                        Learn More
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--======================================================
+        LIVE ALERTS
+    =======================================================-->
+
+    <section class="live-alerts">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Latest Alerts</span>
+
+                <h2>Live Emergency Notifications</h2>
+
+            </div>
+
+            <div class="alerts-grid">
+
+                <div class="alert-card high">
+
+                    <span class="badge danger">
+
+                        HIGH
+
+                    </span>
+
+                    <h3>
+
+                        Flood Warning
+
+                    </h3>
+
+                    <p>
+
+                        Heavy rainfall expected.
+                        Low-lying areas should evacuate immediately.
+
+                    </p>
+
+                    <span class="location">
+
+                        📍 River Zone
+
+                    </span>
+
+                </div>
+
+                <div class="alert-card medium">
+
+                    <span class="badge warning">
+
+                        MEDIUM
+
+                    </span>
+
+                    <h3>
+
+                        Cyclone Watch
+
+                    </h3>
+
+                    <p>
+
+                        Strong winds expected within
+                        the next 24 hours.
+
+                    </p>
+
+                    <span class="location">
+
+                        📍 Coastal Area
+
+                    </span>
+
+                </div>
+
+                <div class="alert-card low">
+
+                    <span class="badge safe">
+
+                        LOW
+
+                    </span>
+
+                    <h3>
+
+                        Heat Wave
+
+                    </h3>
+
+                    <p>
+
+                        Stay hydrated.
+                        Avoid outdoor activities during peak afternoon hours.
+
+                    </p>
+
+                    <span class="location">
+
+                        📍 City Region
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--======================================================
+        WEATHER SECTION
+    =======================================================-->
+
+    <section class="weather">
+
+        <div class="container">
+
+            <div class="weather-box">
+
+                <div class="weather-left">
+
+                    <i class="fa-solid fa-cloud-sun"></i>
+
+                    <h2>
+
+                        Current Weather
+
+                    </h2>
+
+                </div>
+
+                <div class="weather-right">
+
+                    <h3>
+
+                        29°C
+
+                    </h3>
+
+                    <p>
+
+                        Partly Cloudy
+
+                    </p>
+
+                    <span>
+
+                        Humidity : 74%
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--======================================================
+        EMERGENCY STATISTICS
+    =======================================================-->
+
+    <section class="statistics">
+
+        <div class="container">
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <h2>
+
+                        125
+
+                    </h2>
+
+                    <p>
+
+                        Active Alerts
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2>
+
+                        540
+
+                    </h2>
+
+                    <p>
+
+                        Safe Shelters
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2>
+
+                        320
+
+                    </h2>
+
+                    <p>
+
+                        Rescue Teams
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2>
+
+                        12K+
+
+                    </h2>
+
+                    <p>
+
+                        Registered Volunteers
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--======================================================
+        SAFETY TIPS
+    =======================================================-->
+
+    <section class="safety-tips">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Preparedness</span>
+
+                <h2>Emergency Safety Tips</h2>
+
+            </div>
+
+            <div class="tips-grid">
+
+                <div class="tip-card">
+
+                    <i class="fa-solid fa-kit-medical"></i>
+
+                    <h3>
+
+                        First Aid Kit
+
+                    </h3>
+
+                    <p>
+
+                        Always keep medicines,
+                        torch,
+                        batteries,
+                        drinking water,
+                        food and important documents ready.
+
+                    </p>
+
+                </div>
+
+                <div class="tip-card">
+
+                    <i class="fa-solid fa-phone-volume"></i>
+
+                    <h3>
+
+                        Emergency Contacts
+
+                    </h3>
+
+                    <p>
+
+                        Save important emergency
+                        phone numbers in your mobile and keep them accessible.
+
+                    </p>
+
+                </div>
+
+                <div class="tip-card">
+
+                    <i class="fa-solid fa-people-roof"></i>
+
+                    <h3>
+
+                        Family Plan
+
+                    </h3>
+
+                    <p>
+
+                        Discuss evacuation plans
+                        and meeting points with your family members.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--======================================================
+        PART 3 STARTS HERE
+        (Shelters + Volunteers + Donation + FAQ)
+    =======================================================-->
+
+
+        <!-- ==========================================================
+         PART 3
+         SHELTERS SECTION
+    =========================================================== -->
+
+    <section class="shelters" id="shelters">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Safe Locations</span>
+
+                <h2>Nearby Emergency Shelters</h2>
+
+                <p>
+                    Find government-approved shelters with food,
+                    drinking water, electricity and medical support.
+                </p>
+
+            </div>
+
+            <div class="shelter-grid">
+
+                <div class="shelter-card">
+
+                    <div class="shelter-icon">
+                        <i class="fa-solid fa-house"></i>
+                    </div>
+
+                    <h3>Central Relief Camp</h3>
+
+                    <p>Capacity : 500 People</p>
+
+                    <ul>
+                        <li>✔ Food Available</li>
+                        <li>✔ Medical Support</li>
+                        <li>✔ Drinking Water</li>
+                        <li>✔ Charging Facility</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-primary">
+                        View Location
+                    </a>
+
+                </div>
+
+                <div class="shelter-card">
+
+                    <div class="shelter-icon">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+
+                    <h3>Government School Shelter</h3>
+
+                    <p>Capacity : 800 People</p>
+
+                    <ul>
+                        <li>✔ Food</li>
+                        <li>✔ Beds</li>
+                        <li>✔ Medical Team</li>
+                        <li>✔ Security</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-primary">
+                        View Location
+                    </a>
+
+                </div>
+
+                <div class="shelter-card">
+
+                    <div class="shelter-icon">
+                        <i class="fa-solid fa-hospital"></i>
+                    </div>
+
+                    <h3>Community Relief Center</h3>
+
+                    <p>Capacity : 1000 People</p>
+
+                    <ul>
+                        <li>✔ Food</li>
+                        <li>✔ Water</li>
+                        <li>✔ Ambulance</li>
+                        <li>✔ Doctors</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-primary">
+                        View Location
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================================
+         VOLUNTEER SECTION
+    =========================================================== -->
+
+    <section class="volunteers">
+
+        <div class="container">
+
+            <div class="volunteer-wrapper">
+
+                <div class="volunteer-content">
+
+                    <span>Become A Hero</span>
+
+                    <h2>Join Our Volunteer Network</h2>
+
+                    <p>
+
+                        Help rescue teams, distribute food,
+                        support medical camps and assist people during
+                        disasters.
+
+                    </p>
+
+                    <ul>
+
+                        <li>✔ Rescue Operations</li>
+
+                        <li>✔ Food Distribution</li>
+
+                        <li>✔ Medical Assistance</li>
+
+                        <li>✔ Shelter Management</li>
+
+                    </ul>
+
+                    <a href="volunteers.html"
+                        class="btn btn-success">
+
+                        Register as Volunteer
+
+                    </a>
+
+                </div>
+
+                <div class="volunteer-image">
+
+                    <img src="assets/images/volunteer.png"
+                        alt="Volunteer">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================================
+         DONATION SECTION
+    =========================================================== -->
+
+    <section class="donation">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Support Humanity</span>
+
+                <h2>Donate For Disaster Relief</h2>
+
+            </div>
+
+            <div class="donation-grid">
+
+                <div class="donation-card">
+
+                    <i class="fa-solid fa-hand-holding-dollar"></i>
+
+                    <h3>Money</h3>
+
+                    <p>
+
+                        Support emergency rescue
+                        operations financially.
+
+                    </p>
+
+                </div>
+
+                <div class="donation-card">
+
+                    <i class="fa-solid fa-bowl-food"></i>
+
+                    <h3>Food</h3>
+
+                    <p>
+
+                        Donate food packets for
+                        affected families.
+
+                    </p>
+
+                </div>
+
+                <div class="donation-card">
+
+                    <i class="fa-solid fa-shirt"></i>
+
+                    <h3>Clothes</h3>
+
+                    <p>
+
+                        Provide clothes,
+                        blankets and essential supplies.
+
+                    </p>
+
+                </div>
+
+                <div class="donation-card">
+
+                    <i class="fa-solid fa-kit-medical"></i>
+
+                    <h3>Medicines</h3>
+
+                    <p>
+
+                        Donate medicines and
+                        medical equipment.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================================
+         TESTIMONIALS
+    =========================================================== -->
+
+    <section class="testimonials">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Success Stories</span>
+
+                <h2>People We Helped</h2>
+
+            </div>
+
+            <div class="testimonial-grid">
+
+                <div class="testimonial-card">
+
+                    <p>
+
+                        "The emergency alert reached us on time.
+                        Our family safely evacuated before flooding."
+
+                    </p>
+
+                    <h4>- Ramesh</h4>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <p>
+
+                        "Shelter information was accurate and
+                        volunteers helped us throughout."
+
+                    </p>
+
+                    <h4>- Priya</h4>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <p>
+
+                        "Excellent disaster response platform.
+                        Easy to access emergency services."
+
+                    </p>
+
+                    <h4>- Arjun</h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================================
+         FAQ SECTION
+    =========================================================== -->
+
+    <section class="faq">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Frequently Asked Questions</span>
+
+                <h2>Need Help?</h2>
+
+            </div>
+
+            <div class="faq-container">
+
+                <div class="faq-item">
+
+                    <h3>
+                        How do I receive emergency alerts?
+                    </h3>
+
+                    <p>
+
+                        Alerts are displayed on the website
+                        and can also be sent via SMS,
+                        email or mobile notifications.
+
+                    </p>
+
+                </div>
+
+                <div class="faq-item">
+
+                    <h3>
+
+                        How can I become a volunteer?
+
+                    </h3>
+
+                    <p>
+
+                        Register through the Volunteer page
+                        and complete the verification process.
+
+                    </p>
+
+                </div>
+
+                <div class="faq-item">
+
+                    <h3>
+
+                        How do I find the nearest shelter?
+
+                    </h3>
+
+                    <p>
+
+                        Open the Shelters page and allow
+                        location access to view nearby shelters.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================================
+         NEWSLETTER
+    =========================================================== -->
+
+    <section class="newsletter">
+
+        <div class="container">
+
+            <div class="newsletter-box">
+
+                <h2>
+
+                    Subscribe For Emergency Updates
+
+                </h2>
+
+                <p>
+
+                    Receive disaster alerts,
+                    weather warnings and preparedness tips.
+
+                </p>
+
+                <form>
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email">
+
+                    <button
+                        type="submit"
+                        class="btn btn-danger">
+
+                        Subscribe
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================================
+         PART 4 STARTS HERE
+         (Contact + Footer + Scripts + Closing Tags)
+    =========================================================== -->
+
+
+        <!-- ==========================================
+         CONTACT SECTION
+    ========================================== -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Contact Us</span>
+
+                <h2>Emergency Contact Information</h2>
+
+                <p>
+                    Reach us anytime for emergency assistance,
+                    disaster support and public safety information.
+                </p>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- Contact Info -->
+
+                <div class="contact-info">
+
+                    <div class="contact-card">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <h3>Emergency Helpline</h3>
+
+                        <p>112</p>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="fa-solid fa-truck-medical"></i>
+
+                        <h3>Ambulance</h3>
+
+                        <p>108</p>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="fa-solid fa-fire-extinguisher"></i>
+
+                        <h3>Fire Service</h3>
+
+                        <p>101</p>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <h3>Police</h3>
+
+                        <p>100</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Contact Form -->
+
+                <div class="contact-form">
+
+                    <form>
+
+                        <div class="input-group">
+
+                            <input
+                                type="text"
+                                placeholder="Full Name"
+                                required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <input
+                                type="email"
+                                placeholder="Email Address"
+                                required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <input
+                                type="tel"
+                                placeholder="Mobile Number"
+                                required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <textarea
+                                rows="6"
+                                placeholder="Type your message..."
+                                required></textarea>
+
+                        </div>
+
+                        <button
+                            class="btn btn-primary"
+                            type="submit">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- About -->
+
+                <div class="footer-column">
+
+                    <h2 class="footer-logo">
+
+                        <i class="fa-solid fa-shield-heart"></i>
+
+                        DisasterSafe
+
+                    </h2>
+
+                    <p>
+
+                        A professional Disaster Management System
+                        providing emergency alerts, rescue information,
+                        shelter locations and disaster preparedness.
+
+                    </p>
+
+                    <div class="social-icons">
+
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                        <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+
+                    </div>
+
+                </div>
+
+                <!-- Quick Links -->
+
+                <div class="footer-column">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+
+                        <li><a href="index.html">Home</a></li>
+
+                        <li><a href="about.html">About</a></li>
+
+                        <li><a href="disasters.html">Disasters</a></li>
+
+                        <li><a href="alerts.html">Alerts</a></li>
+
+                        <li><a href="shelters.html">Shelters</a></li>
+
+                        <li><a href="volunteers.html">Volunteers</a></li>
+
+                        <li><a href="donate.html">Donate</a></li>
+
+                        <li><a href="contact.html">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Emergency -->
+
+                <div class="footer-column">
+
+                    <h3>Emergency Numbers</h3>
+
+                    <ul>
+
+                        <li>📞 National Emergency : 112</li>
+
+                        <li>🚑 Ambulance : 108</li>
+
+                        <li>🔥 Fire : 101</li>
+
+                        <li>👮 Police : 100</li>
+
+                        <li>🚨 Disaster Control : 1070</li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Newsletter -->
+
+                <div class="footer-column">
+
+                    <h3>Stay Updated</h3>
+
+                    <p>
+
+                        Subscribe to receive emergency alerts
+                        and disaster preparedness updates.
+
+                    </p>
+
+                    <form class="footer-form">
+
+                        <input
+                            type="email"
+                            placeholder="Your Email">
+
+                        <button
+                            class="btn btn-danger">
+
+                            Subscribe
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © 2026 DisasterSafe.
+                    All Rights Reserved.
+
+                </p>
+
+                <div class="footer-links">
+
+                    <a href="#">Privacy Policy</a>
+
+                    <a href="#">Terms & Conditions</a>
+
+                    <a href="#">Accessibility</a>
+
+                    <a href="#">Sitemap</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    </main>
+
+    <!-- ==========================================
+         FLOATING BUTTONS
+    ========================================== -->
+
+    <button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Scroll to top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <a
+        href="emergency.html"
+        class="floating-sos">
+
+        <i class="fa-solid fa-bell"></i>
+
+    </a>
+
+    <div id="chatbot" class="chatbot-widget">
+
+        <button id="chatToggle" class="chat-toggle" type="button" aria-label="Open chat assistant">
+            <i class="fa-solid fa-comments"></i>
+        </button>
+
+        <div class="chatbot-panel">
+
+            <div class="chatbot-header">
+
+                <h3>Disaster Assistant</h3>
+
+                <button id="chatClose" class="chat-close" type="button" aria-label="Close chat assistant">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+            <div id="chatBody" class="chat-body"></div>
+
+            <div id="quickReplies" class="quick-replies"></div>
+
+            <div id="suggestionList" class="suggestion-list"></div>
+
+            <div class="chat-input-row">
+
+                <input id="chatInput" type="text" placeholder="Ask about disasters...">
+
+                <button id="sendMessage" class="send-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+                <button id="voiceButton" class="voice-btn">
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+
+            </div>
+
+            <div class="chat-actions">
+
+                <button id="downloadChat" class="chat-action-btn">Download</button>
+
+                <button id="clearChat" class="chat-action-btn">Clear</button>
+
+                <button id="exportChat" class="chat-action-btn">Export</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================
+         JAVASCRIPT FILES
+    ========================================== -->
+
+    <script src="assets/js/utils.js?v=20260804"></script>
+
+    <script src="assets/js/main.js?v=20260804"></script>
+
+    <script src="assets/js/alerts.js?v=20260804"></script>
+
+    <script src="assets/js/weather.js?v=20260804"></script>
+
+    <script src="assets/js/map.js?v=20260804"></script>
+
+    <script src="assets/js/emergency.js?v=20260804"></script>
+
+    <script src="assets/js/chatbot.js?v=20260804"></script>
+
+    <!-- Leaflet JS -->
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</body>
+
+</html>

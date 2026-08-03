@@ -1,0 +1,254 @@
+{
+  "lastUpdated": "2026-01-01T00:00:00Z",
+  "version": "1.0.0",
+  "totalDisasters": 12,
+  "disasters": [
+    {
+      "id": 1,
+      "name": "Flood",
+      "category": "Natural",
+      "severity": "High",
+      "icon": "fa-water",
+      "color": "#2196F3",
+      "description": "Overflow of water causing damage to life and property.",
+      "causes": [
+        "Heavy Rainfall",
+        "Dam Failure",
+        "River Overflow",
+        "Cyclones"
+      ],
+      "precautions": [
+        "Move to higher ground",
+        "Switch off electricity",
+        "Avoid flood water",
+        "Keep emergency kit ready"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/flood.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Earthquake",
+      "category": "Natural",
+      "severity": "Extreme",
+      "icon": "fa-house-crack",
+      "color": "#795548",
+      "description": "Sudden shaking of the Earth's surface.",
+      "causes": [
+        "Tectonic Plate Movement",
+        "Volcanic Activity"
+      ],
+      "precautions": [
+        "Drop, Cover and Hold",
+        "Stay away from windows",
+        "Move to open area",
+        "Do not use elevators"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/earthquake.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Cyclone",
+      "category": "Natural",
+      "severity": "High",
+      "icon": "fa-wind",
+      "color": "#3F51B5",
+      "description": "Powerful tropical storm with heavy winds and rain.",
+      "causes": [
+        "Warm Ocean Water",
+        "Low Pressure System"
+      ],
+      "precautions": [
+        "Stay indoors",
+        "Secure loose objects",
+        "Follow evacuation orders",
+        "Stock essential supplies"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/cyclone.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Tsunami",
+      "category": "Natural",
+      "severity": "Extreme",
+      "icon": "fa-water",
+      "color": "#00BCD4",
+      "description": "Large sea waves triggered by underwater disturbances.",
+      "causes": [
+        "Underwater Earthquakes",
+        "Volcanic Eruptions"
+      ],
+      "precautions": [
+        "Move to higher ground",
+        "Stay away from beaches",
+        "Listen to official alerts"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/tsunami.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Wildfire",
+      "category": "Natural",
+      "severity": "High",
+      "icon": "fa-fire",
+      "color": "#FF5722",
+      "description": "Uncontrolled fire spreading rapidly through forests.",
+      "causes": [
+        "Lightning",
+        "Human Negligence",
+        "Dry Weather"
+      ],
+      "precautions": [
+        "Evacuate immediately",
+        "Wear protective mask",
+        "Avoid smoke"
+      ],
+      "emergencyNumber": "101",
+      "image": "assets/images/disasters/wildfire.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Landslide",
+      "category": "Natural",
+      "severity": "High",
+      "icon": "fa-mountain",
+      "color": "#8D6E63",
+      "description": "Movement of rock, soil and debris down slopes.",
+      "causes": [
+        "Heavy Rain",
+        "Earthquakes",
+        "Deforestation"
+      ],
+      "precautions": [
+        "Leave danger zone",
+        "Avoid steep slopes",
+        "Follow evacuation instructions"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/landslide.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Heatwave",
+      "category": "Climate",
+      "severity": "Medium",
+      "icon": "fa-sun",
+      "color": "#FFC107",
+      "description": "Prolonged period of extremely high temperatures.",
+      "causes": [
+        "Climate Change",
+        "High Pressure Systems"
+      ],
+      "precautions": [
+        "Drink water",
+        "Avoid direct sunlight",
+        "Wear light clothing"
+      ],
+      "emergencyNumber": "108",
+      "image": "assets/images/disasters/heatwave.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Drought",
+      "category": "Climate",
+      "severity": "Medium",
+      "icon": "fa-seedling",
+      "color": "#A1887F",
+      "description": "Long-term shortage of rainfall causing water scarcity.",
+      "causes": [
+        "Low Rainfall",
+        "Climate Change"
+      ],
+      "precautions": [
+        "Conserve water",
+        "Use efficient irrigation",
+        "Follow local advisories"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/drought.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Thunderstorm",
+      "category": "Weather",
+      "severity": "Medium",
+      "icon": "fa-cloud-bolt",
+      "color": "#607D8B",
+      "description": "Storm with lightning, thunder and heavy rainfall.",
+      "causes": [
+        "Atmospheric Instability"
+      ],
+      "precautions": [
+        "Stay indoors",
+        "Avoid tall trees",
+        "Disconnect electrical appliances"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/thunderstorm.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Volcanic Eruption",
+      "category": "Natural",
+      "severity": "Extreme",
+      "icon": "fa-volcano",
+      "color": "#E53935",
+      "description": "Eruption of lava, ash and volcanic gases.",
+      "causes": [
+        "Magma Pressure"
+      ],
+      "precautions": [
+        "Evacuate immediately",
+        "Wear protective mask",
+        "Avoid ash clouds"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/volcano.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Pandemic",
+      "category": "Health",
+      "severity": "Extreme",
+      "icon": "fa-virus",
+      "color": "#9C27B0",
+      "description": "Global outbreak of infectious disease.",
+      "causes": [
+        "Virus",
+        "Bacteria"
+      ],
+      "precautions": [
+        "Wash hands",
+        "Wear masks",
+        "Vaccination",
+        "Maintain distancing"
+      ],
+      "emergencyNumber": "1075",
+      "image": "assets/images/disasters/pandemic.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Industrial Accident",
+      "category": "Man-Made",
+      "severity": "High",
+      "icon": "fa-industry",
+      "color": "#616161",
+      "description": "Accidents involving factories, chemicals or hazardous materials.",
+      "causes": [
+        "Equipment Failure",
+        "Human Error",
+        "Chemical Leak"
+      ],
+      "precautions": [
+        "Evacuate affected area",
+        "Follow emergency officials",
+        "Use protective equipment"
+      ],
+      "emergencyNumber": "112",
+      "image": "assets/images/disasters/industrial.jpg"
+    }
+  ]
+}
